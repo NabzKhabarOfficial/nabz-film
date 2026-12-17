@@ -1,2656 +1,2577 @@
 WEBVTT
 
-00:00:00 --> 00:00:04
-So, one question to ask
-ourselves is,
-
-00:00:04 --> 00:00:08
-what is engineering?
-How do we define,
-
-00:00:08 --> 00:00:15
-what is engineering?
-Well, the definition I like to
-
-00:00:15 --> 00:00:22
-use is one put forth by Steve
-Senturia, one of our professors
-
-00:00:22 --> 00:00:28
-who is now retired.
-He defined engineering to be
-
-00:00:28 --> 00:00:35
-the purposeful use of science.
-All right, so what is 6.002
-
-00:00:35 --> 00:00:38
-about?
-So, 6.002 is a first course in
-
-00:00:38 --> 00:00:41
-engineering.
-And I like to view 6.002 as the
-
-00:00:41 --> 00:00:44
-gainful employment of Maxwell's
-equations.
-
-00:00:44 --> 00:00:48
-Many of you have seen Maxwell's
-equations before.
-
-00:00:48 --> 00:00:52
-Most of you should have.
-And they are hard stuff.
-
-00:00:52 --> 00:00:57
-6.002 is all about teaching you
-how to simplify our lives,
-
-00:00:57 --> 00:01:02
-make things simple.
-So, if you can gainfully employ
-
-00:01:02 --> 00:01:07
-Maxwell's equations,
-gainfully employ the facts of
-
-00:01:07 --> 00:01:11
-nature to build very interesting
-systems.
-
-00:01:11 --> 00:01:15
-So let me show you how the
-transition is made.
-
-00:01:15 --> 00:01:20
-So, there's a world around us,
-nature, so we made some
-
-00:01:20 --> 00:01:24
-observations in nature.
-We make measurements,
-
-00:01:24 --> 00:01:30
-and we can write down large
-tables of measurements.
-
-00:01:30 --> 00:01:33
-So, for example,
-we can take objects and measure
-
-00:01:33 --> 00:01:37
-the voltage across them,
-and look at the resulting
-
-00:01:37 --> 00:01:41
-current through the elements.
-So, we may end up getting a
-
-00:01:41 --> 00:01:44
-bunch of values such as
-[CHALKBOARD].
-
-00:01:44 --> 00:01:48
-So, we start out life with
-making measurements on what
-
-00:01:48 --> 00:01:51
-exists.
-And we build a bunch of tables.
-
-00:01:51 --> 00:01:54
-Now, we could directly take
-these tables,
-
-00:01:54 --> 00:01:57
-and based on observations of
-these tables,
-
-00:01:57 --> 00:02:01
-we could go ahead and build
-very interesting engineering
-
-00:02:01 --> 00:02:06
-systems that help us out in
-day-to-day lives.
-
-00:02:06 --> 00:02:10
-But that's incredibly hard.
-Imagine having to resort to a
-
-00:02:10 --> 00:02:14
-set of tables to do any kind of
-useful work.
-
-00:02:14 --> 00:02:18
-So what we do as engineers,
-we first layer a level of
-
-00:02:18 --> 00:02:21
-abstraction.
-We look at all the data,
-
-00:02:21 --> 00:02:25
-and somehow layer abstraction
-such that we can simplify or
-
-00:02:25 --> 00:02:30
-much more succinctly put in a
-simple equation or a simple
-
-00:02:30 --> 00:02:35
-statement what these numbers are
-telling us.
-
-00:02:35 --> 00:02:37
-OK, so for example,
-our physics laws,
-
-00:02:37 --> 00:02:41
-so laws of physics for example
-are simply abstractions,
-
-00:02:41 --> 00:02:45
-the laws of abstractions.
-So, these sets of numbers can
-
-00:02:45 --> 00:02:48
-be codified by Ohm's law,
-for example,
-
-00:02:48 --> 00:02:51
-V is equal to RI,
-the voltage current,
-
-00:02:51 --> 00:02:54
-relates to the resistance of
-the object.
-
-00:02:54 --> 00:02:58
-So, V is equal to RI is a law
-that succinctly describes a set
-
-00:02:58 --> 00:03:02
-of experiments,
-and replaces a large number of
-
-00:03:02 --> 00:03:06
-tables with a very simple
-statement.
-
-00:03:06 --> 00:03:09
-You could call this the law,
-or you could call it an
-
-00:03:09 --> 00:03:13
-abstraction.
-OK so you see laws of physics,
-
-00:03:13 --> 00:03:16
-call them abstractions of
-physics if you like.
-
-00:03:16 --> 00:03:21
-Similarly, there are Maxwell's
-equations and so on and so
-
-00:03:21 --> 00:03:23
-forth.
-So, this is what is.
-
-00:03:23 --> 00:03:27
-This is what's out there.
-OK, and a law as an abstraction
-
-00:03:27 --> 00:03:31
-describe the properties of
-nature, as we see it,
-
-00:03:31 --> 00:03:35
-in some succinct form.
-Now, if you want to go and
-
-00:03:35 --> 00:03:38
-build useful things,
-we could take these
-
-00:03:38 --> 00:03:40
-abstractions,
-take Maxwell's equations,
-
-00:03:40 --> 00:03:43
-and go and build things.
-But it's hard.
-
-00:03:43 --> 00:03:44
-It's really,
-really hard.
-
-00:03:44 --> 00:03:48
-And what you learn in,
-at MIT is this place is all
-
-00:03:48 --> 00:03:51
-about simplifying things.
-Take complicated things,
-
-00:03:51 --> 00:03:55
-build layers of abstraction,
-and simplify things so that we
-
-00:03:55 --> 00:04:00
-can build useful systems.
-Even in 6.002 we start life by
-
-00:04:00 --> 00:04:04
-making a huge leap from
-Maxwell's equations to a couple
-
-00:04:04 --> 00:04:09
-of very, very simple laws.
-OK, I'm going to show you that
-
-00:04:09 --> 00:04:14
-leap that we will make today.
-So, the first abstraction that
-
-00:04:14 --> 00:04:18
-we layer is called the lump
-circuit abstraction.
-
-00:04:18 --> 00:04:22
-OK, in the lump circuit
-abstraction, what we do is we
-
-00:04:22 --> 00:04:27
-make a set of simplifications
-that allows us to view a set of
-
-00:04:27 --> 00:04:32
-objects as discrete or lumped
-elements.
-
-00:04:32 --> 00:04:35
-So, we may, I will define
-voltage sources.
-
-00:04:35 --> 00:04:38
-We'll define resistors.
-We'll define capacitors,
-
-00:04:38 --> 00:04:41
-and so on.
-OK, and I'm going to make the
-
-00:04:41 --> 00:04:46
-jump, and show you how we make
-the jump in a few minutes.
-
-00:04:46 --> 00:04:49
-So, on that sort of
-abstraction, we then layer yet
-
-00:04:49 --> 00:04:53
-another abstract layer.
-And let me call that the
-
-00:04:53 --> 00:04:56
-amplifier abstraction.
-OK, remember,
-
-00:04:56 --> 00:05:00
-here we are absolutely down and
-dirty.
-
-00:05:00 --> 00:05:02
-We are setting the probes,
-measuring objects,
-
-00:05:02 --> 00:05:05
-and building huge tables.
-We abstracted things into
-
-00:05:05 --> 00:05:07
-simple laws, and life got a
-little better.
-
-00:05:07 --> 00:05:11
-OK, I'm going to show you can
-abstract things further out and
-
-00:05:11 --> 00:05:14
-build discrete objects,
-and, you could build even more
-
-00:05:14 --> 00:05:17
-interesting components called
-amplifiers and begin playing
-
-00:05:17 --> 00:05:20
-around with amplifiers.
-OK, so when you are using
-
-00:05:20 --> 00:05:23
-amplifiers, you don't really
-have to worry about the details
-
-00:05:23 --> 00:05:26
-of Maxwell's equations.
-OK, I'll give you some very
-
-00:05:26 --> 00:05:29
-simple abstract rules of
-behavior for an amplifier,
-
-00:05:29 --> 00:05:32
-and you can go build very
-interesting systems without
-
-00:05:32 --> 00:05:35
-really, really knowing how
-Maxwell's equations applies to
-
-00:05:35 --> 00:05:40
-that because you will be working
-at this abstract layer.
-
-00:05:40 --> 00:05:43
-However, since you're
-engineers, and you are good at
-
-00:05:43 --> 00:05:47
-building such systems,
-it's very important for you to
-
-00:05:47 --> 00:05:51
-understand how we make this leap
-from the laws of physics into
-
-00:05:51 --> 00:05:54
-some of our very primitive
-engineering abstractions.
-
-00:05:54 --> 00:05:58
-So, once we make the amplified
-abstraction in 6.002,
-
-00:05:58 --> 00:06:02
-by the way, 6.002 starts here.
-We start from the laws of
-
-00:06:02 --> 00:06:06
-physics and then proceed all the
-way out.
-
-00:06:06 --> 00:06:10
-So, once we talk about
-amplifiers we will take two
-
-00:06:10 --> 00:06:12
-pads.
-On the amplifier,
-
-00:06:12 --> 00:06:18
-you will build the next
-abstraction called the digital
-
-00:06:18 --> 00:06:21
-abstraction.
-OK, and with the digital
-
-00:06:21 --> 00:06:27
-abstraction, we will build new
-elements such as inverters and
-
-00:06:27 --> 00:06:31
-combinational gates,
-OK?
-
-00:06:31 --> 00:06:35
-So, notice we are building
-bigger, and bigger things,
-
-00:06:35 --> 00:06:38
-which have more and more
-complicated behavior inside
-
-00:06:38 --> 00:06:42
-them, but which are very simple
-to describe, right?
-
-00:06:42 --> 00:06:47
-So, following the digital
-abstraction, we will superimpose
-
-00:06:47 --> 00:06:51
-the combinational logic
-abstraction on top of that,
-
-00:06:51 --> 00:06:54
-and define functional blocks
-that look like this:
-
-00:06:54 --> 00:06:56
-some inputs,
-some function,
-
-00:06:56 --> 00:07:01
-some outputs.
-The next abstraction on top of
-
-00:07:01 --> 00:07:06
-that will be the clock digital
-abstraction, where we will have
-
-00:07:06 --> 00:07:10
-some notion of time introduced
-into the system.
-
-00:07:10 --> 00:07:14
-There will be a clock,
-and this will be some function.
-
-00:07:14 --> 00:07:19
-And there will be a clock that
-introduces time into the sort of
-
-00:07:19 --> 00:07:23
-logic values that functions
-operate upon.
-
-00:07:23 --> 00:07:26
-Following that,
-the next level of abstraction
-
-00:07:26 --> 00:07:32
-that we build is called
-instruction set abstraction.
-
-00:07:32 --> 00:07:37
-OK, now you begin to see things
-that consumers get to look at.
-
-00:07:37 --> 00:07:42
-Can someone give me an example
-of, or name an instruction set,
-
-00:07:42 --> 00:07:45
-or instruction set abstraction?
-Bingo.
-
-00:07:45 --> 00:07:48
-So, x86 is one set of
-abstractions.
-
-00:07:48 --> 00:07:51
-And in fact,
-in many universities,
-
-00:07:51 --> 00:07:55
-education could well start just
-by saying, OK,
-
-00:07:55 --> 00:07:59
-here's an abstraction.
-These are the x86 instructions,
-
-00:07:59 --> 00:08:02
-OK?
-Some MIT gurus have designed
-
-00:08:02 --> 00:08:05
-this awesome little
-microprocessor,
-
-00:08:05 --> 00:08:07
-OK?
-So you just worry about,
-
-00:08:07 --> 00:08:11
-you take this abstraction layer
-here, the assembly instructions,
-
-00:08:11 --> 00:08:14
-and you go and build systems on
-top of that.
-
-00:08:14 --> 00:08:18
-OK, so this is an abstraction
-layer called the x86 layer.
-
-00:08:18 --> 00:08:20
-There are other abstraction
-layers.
-
-00:08:20 --> 00:08:24
-In 6.004, you will learn about,
-I believe, the alpha or the
-
-00:08:24 --> 00:08:29
-beta, OK, and various other
-abstractions at this point.
-
-00:08:29 --> 00:08:31
-So, 6.002 kind of goes until
-here.
-
-00:08:31 --> 00:08:36
-6.002 takes me from the world
-of physics all the way to the
-
-00:08:36 --> 00:08:40
-world of interesting analog and
-digital systems.
-
-00:08:40 --> 00:08:44
-OK, 004, the course on
-computation structures,
-
-00:08:44 --> 00:08:48
-will show you how to build
-computers all the way from
-
-00:08:48 --> 00:08:53
-simple digital objects all the
-way to big systems.
-
-00:08:53 --> 00:08:56
-Following that,
-you learn about language
-
-00:08:56 --> 00:08:59
-abstractions,
-Java, C, and other languages,
-
-00:08:59 --> 00:09:05
-and that's in 6.002.
-And there are several other
-
-00:09:05 --> 00:09:08
-courses that will cover that.
-Following this,
-
-00:09:08 --> 00:09:12
-you learn about software system
-abstractions,
-
-00:09:12 --> 00:09:16
-and software systems,
-you will learn about operating
-
-00:09:16 --> 00:09:18
-systems.
-Any example of an operating
-
-00:09:18 --> 00:09:22
-system abstraction that people
-know out there?
-
-00:09:22 --> 00:09:23
-What's that?
-Linux.
-
-00:09:23 --> 00:09:26
-What else?
-I'm just wondering how long
-
-00:09:26 --> 00:09:32
-I'll have to go before I hear
-what I want to hear.
-
-00:09:32 --> 00:09:35
-[LAUGHTER] OK,
-so we have a bunch of software
-
-00:09:35 --> 00:09:37
-systems.
-So, if we have a bunch of
-
-00:09:37 --> 00:09:39
-software systems,
-these are nothing but
-
-00:09:39 --> 00:09:42
-abstractions.
-Linux simply implies a set of
-
-00:09:42 --> 00:09:45
-system calls that the programs
-must adhere to.
-
-00:09:45 --> 00:09:48
-Windows is another set of
-system calls.
-
-00:09:48 --> 00:09:50
-That's it.
-And see how much money they
-
-00:09:50 --> 00:09:54
-made out of it?
-OK, it's all about abstraction
-
-00:09:54 --> 00:09:56
-layers, that all start from
-nature.
-
-00:09:56 --> 00:09:58
-All right?
-Build abstraction upon
-
-00:09:58 --> 00:10:01
-abstraction upon abstraction
-upon abstraction,
-
-00:10:01 --> 00:10:06
-and someone out here are lots
-of dollars.
-
-00:10:06 --> 00:10:09
-OK, so based on these
-abstractions,
-
-00:10:09 --> 00:10:14
-we can then build useful things
-for human beings.
-
-00:10:14 --> 00:10:18
-We can build very useful
-things, video games,
-
-00:10:18 --> 00:10:24
-so we can send space shuttles
-up, and a whole bunch of other
-
-00:10:24 --> 00:10:27
-systems.
-But it's based on these
-
-00:10:27 --> 00:10:32
-abstraction layers.
-What's unique about education
-
-00:10:32 --> 00:10:34
-at MIT?
-What's unique about 6.002 and
-
-00:10:34 --> 00:10:36
-EECS?
-Is to my knowledge,
-
-00:10:36 --> 00:10:41
-there are not many other places
-in the world where you will get
-
-00:10:41 --> 00:10:45
-an education in everything going
-all the way from nature to how
-
-00:10:45 --> 00:10:49
-to build very complicated analog
-and digital systems.
-
-00:10:49 --> 00:10:53
-OK, we will show you layer upon
-layer upon layer upon layer,
-
-00:10:53 --> 00:10:57
-peel away the onion until you
-are down to raw nature,
-
-00:10:57 --> 00:11:00
-OK, through Maxwell's
-equations.
-
-00:11:00 --> 00:11:02
-So, 6.002, 004,
-this is 033,
-
-00:11:02 --> 00:11:07
-OK, 6.170, and so on.
-OK, the whole EECS is about
-
-00:11:07 --> 00:11:11
-building abstraction layers,
-one on top of the other.
-
-00:11:11 --> 00:11:14
-So that's one path.
-There's the analog path.
-
-00:11:14 --> 00:11:18
-The analog path would take an
-amplifier, and build an
-
-00:11:18 --> 00:11:21
-abstraction layer called the
-op-amp.
-
-00:11:21 --> 00:11:25
-See how similar they all look?
-You know the amplifier,
-
-00:11:25 --> 00:11:29
-the inverter of the digital
-world, and the operational
-
-00:11:29 --> 00:11:34
-amplifier in the analog world,
-just different ways of looking
-
-00:11:34 --> 00:11:39
-at the same devices.
-So, to build an analog system,
-
-00:11:39 --> 00:11:43
-to build an operational
-amplifier, and then,
-
-00:11:43 --> 00:11:48
-here we go end up building a
-whole bunch of different
-
-00:11:48 --> 00:11:51
-interesting analog system
-components.
-
-00:11:51 --> 00:11:56
-OK, and these components might
-look like oscillators.
-
-00:11:56 --> 00:12:02
-They might look like filters.
-OK, they look like power
-
-00:12:02 --> 00:12:08
-supplies, a whole bunch of very
-interesting abstract components,
-
-00:12:08 --> 00:12:13
-which pulled together can then
-give you the next set of
-
-00:12:13 --> 00:12:17
-systems.
-And these systems might be
-
-00:12:17 --> 00:12:22
-toasters, or say for example
-other analog systems like the
-
-00:12:22 --> 00:12:28
-various control systems for
-various power plants and so on
-
-00:12:28 --> 00:12:31
-and so forth,
-and ultimately,
-
-00:12:31 --> 00:12:36
-fun and dollars.
-OK, so 6.002 is about going
-
-00:12:36 --> 00:12:39
-from physics all the way to this
-point.
-
-00:12:39 --> 00:12:43
-We will build interesting
-analog systems,
-
-00:12:43 --> 00:12:48
-and take you up to interesting
-digital system components,
-
-00:12:48 --> 00:12:54
-from which 004 will take you
-all the way to building computer
-
-00:12:54 --> 00:12:57
-architectures.
-So that, in a nutshell,
-
-00:12:57 --> 00:13:03
-kind of gives you a feel for
-the space of EECS.
-
-00:13:03 --> 00:13:08
-OK, this chart here is almost a
-vignette of what EECS at MIT is
-
-00:13:08 --> 00:13:11
-all about.
-And this is the world according
-
-00:13:11 --> 00:13:14
-to Agarwal, because he's
-teaching 002.
-
-00:13:14 --> 00:13:18
-OK, so this is 6.002,
-and the rest of EECS is
-
-00:13:18 --> 00:13:22
-somewhere out there.
-OK, so I'm going to do now is
-
-00:13:22 --> 00:13:26
-throughout this course;
-I want you to think about which
-
-00:13:26 --> 00:13:30
-part in this vignette we are in.
-So, right now,
-
-00:13:30 --> 00:13:33
-I'm going to start here and
-take you here.
-
-00:13:33 --> 00:13:37
-OK, and as you get closer and
-closer, things get simpler,
-
-00:13:37 --> 00:13:39
-and simpler,
-and simpler.
-
-00:13:39 --> 00:13:42
-Still, the final abstractions
-are pedal, brake,
-
-00:13:42 --> 00:13:45
-steering wheel.
-I mean, that's the abstraction
-
-00:13:45 --> 00:13:48
-to play a game,
-right, four or five very simple
-
-00:13:48 --> 00:13:51
-interfaces, and that's all you
-need to know.
-
-00:13:51 --> 00:13:54
-And everybody in the world can
-play stuff.
-
-00:13:54 --> 00:13:56
-So remember,
-this stuff is complicated.
-
-00:13:56 --> 00:14:00
-This stuff is very,
-very simple.
-
-00:14:00 --> 00:14:03
-OK, and the more we build
-abstractions and come to this
-
-00:14:03 --> 00:14:05
-side, things get simpler and
-simpler.
-
-00:14:05 --> 00:14:09
-So, a large part of what I'll
-cover today is make the biggest
-
-00:14:09 --> 00:14:11
-simplification.
-The biggest simplification we
-
-00:14:11 --> 00:14:15
-will make his go from Maxwell's
-equation to some very,
-
-00:14:15 --> 00:14:18
-very simple algebraic rules.
-OK, I did Maxwell's equations
-
-00:14:18 --> 00:14:19
-myself.
-And I tell you,
-
-00:14:19 --> 00:14:22
-they were very interesting
-stuff but complicated.
-
-00:14:22 --> 00:14:25
-I can't imagine building
-efficient systems using
-
-00:14:25 --> 00:14:30
-Maxwell's equations.
-So, let's take an example,
-
-00:14:30 --> 00:14:34
-OK?
-So, let's say I have a battery.
-
-00:14:34 --> 00:14:39
-Just switch to page three of
-your course notes.
-
-00:14:39 --> 00:14:43
-And let's say I connect that to
-a bulb.
-
-00:14:43 --> 00:14:49
-OK, and this is a wire.
-And, the battery supplies some
-
-00:14:49 --> 00:14:53
-voltage, V, and I ask you a
-simple question.
-
-00:14:53 --> 00:14:57
-What is the current through the
-bulb?
-
-00:14:57 --> 00:15:05
-OK, so here is something that I
-can build using objects.
-
-00:15:05 --> 00:15:07
-I can pick a round from stores
-and so on.
-
-00:15:07 --> 00:15:11
-And I can collect them up in
-this way, and ask the question,
-
-00:15:11 --> 00:15:12
-what is the current,
-I?
-
-00:15:12 --> 00:15:16
-Now, if all you've done is
-learn about Maxwell's equations,
-
-00:15:16 --> 00:15:19
-you can roll up your sleeves
-and say, ah-ha!
-
-00:15:19 --> 00:15:23
-The first step is to write down
-all of Maxwell's equations,
-
-00:15:23 --> 00:15:26
-and you can say,
-del cross E is minus del and go
-
-00:15:26 --> 00:15:28
-on, and on, and on,
-OK, and write out all of
-
-00:15:28 --> 00:15:32
-Maxwell's equations and say,
-now how do I get from there to
-
-00:15:32 --> 00:15:35
-here?
-OK, it's very good.
-
-00:15:35 --> 00:15:37
-You can do it.
-OK, you can do it,
-
-00:15:37 --> 00:15:39
-but it's very complicated.
-OK, so instead,
-
-00:15:39 --> 00:15:42
-what you're going to do is take
-the easy way.
-
-00:15:42 --> 00:15:46
-So, what I want to remind you
-is that this course is actually
-
-00:15:46 --> 00:15:47
-very easy.
-OK remember,
-
-00:15:47 --> 00:15:51
-we're going to be building
-abstraction upon abstraction to
-
-00:15:51 --> 00:15:54
-make your lives easier.
-If you think your lives are
-
-00:15:54 --> 00:15:57
-getting more complicated,
-then you are not using
-
-00:15:57 --> 00:16:02
-intuition enough.
-OK, just remember the big I
-
-00:16:02 --> 00:16:04
-word.
-It's all about making things
-
-00:16:04 --> 00:16:07
-simple.
-OK, so let me give you an
-
-00:16:07 --> 00:16:10
-analogy.
-So, suppose you have an object.
-
-00:16:10 --> 00:16:13
-OK, and I apply a force to the
-object.
-
-00:16:13 --> 00:16:16
-It's an analogy,
-OK to get some insight into how
-
-00:16:16 --> 00:16:19
-to do this.
-So, I say here's an object.
-
-00:16:19 --> 00:16:22
-I apply a force,
-and I ask you the question.
-
-00:16:22 --> 00:16:27
-What is the acceleration of the
-object when I apply a force,
-
-00:16:27 --> 00:16:31
-F?
-So, how would you do it?
-
-00:16:31 --> 00:16:33
-OK, and eighth,
-or ninth, or tenth grader can
-
-00:16:33 --> 00:16:36
-do this.
-OK, they would ask me,
-
-00:16:36 --> 00:16:39
-what's the mass of the object?
-OK, I ask you what is the
-
-00:16:39 --> 00:16:42
-acceleration?
-You would turn around and ask
-
-00:16:42 --> 00:16:44
-me, what is the mass of the
-object?
-
-00:16:44 --> 00:16:47
-I tell you, the mass of the
-object is M.
-
-00:16:47 --> 00:16:50
-And then you say,
-oh sure, A is F divided by M,
-
-00:16:50 --> 00:16:52
-done.
-It's as simple as that.
-
-00:16:52 --> 00:16:56
-OK, I could have gone into all
-kinds of differential equations
-
-00:16:56 --> 00:17:02
-and so on to figure that out,
-but you asked me for the mass.
-
-00:17:02 --> 00:17:05
-And you gave me the answer,
-A is F divided by M.
-
-00:17:05 --> 00:17:08
-So, you ignored a bunch of
-things.
-
-00:17:08 --> 00:17:10
-You ignored the shape of the
-object.
-
-00:17:10 --> 00:17:14
-You ignored its color.
-You ignored its temperature.
-
-00:17:14 --> 00:17:17
-OK, and you ignored the soft or
-hard or whatever.
-
-00:17:17 --> 00:17:20
-OK, you ignored a whole bunch
-of things.
-
-00:17:20 --> 00:17:25
-You were focused on one thing.
-OK, you're focused on its mass.
-
-00:17:25 --> 00:17:29
-And, it turns out that the
-process really was developed
-
-00:17:29 --> 00:17:34
-from a set of simplifications.
-That is called,
-
-00:17:34 --> 00:17:40
-does anybody remember this?
-Point mass simplification.
-
-00:17:40 --> 00:17:44
-OK, so, in physics,
-you've done this before.
-
-00:17:44 --> 00:17:49
-OK, you've simplified your
-lives by viewing objects as
-
-00:17:49 --> 00:17:55
-having a mass at a point,
-and force is acting at that
-
-00:17:55 --> 00:17:58
-point.
-OK, M is that property of the
-
-00:17:58 --> 00:18:02
-object that is of interest to
-you.
-
-00:18:02 --> 00:18:06
-This process is called,
-in physics, point mass
-
-00:18:06 --> 00:18:14
-discretization.
-OK, now using an analogy,
-
-00:18:14 --> 00:18:24
-and I'm going to show you a
-similar simple process to do the
-
-00:18:24 --> 00:18:31
-problem with the light bulb.
-OK, so take my light bulb
-
-00:18:31 --> 00:18:32
-again,
-
-00:18:32 --> 00:18:42
-
-
-00:18:42 --> 00:18:44
-And I focus on the filament of
-the light bulb.
-
-00:18:44 --> 00:18:48
-OK, all I care about is the
-current flowing through the
-
-00:18:48 --> 00:18:50
-light bulb.
-OK, I don't care about whether
-
-00:18:50 --> 00:18:53
-the filament is twisted,
-whether it's hot.
-
-00:18:53 --> 00:18:57
-I don't care about its shape.
-I don't care about its color.
-
-00:18:57 --> 00:19:00
-All I care about is the
-current.
-
-00:19:00 --> 00:19:03
-OK, so to do that,
-what we can do here at a very
-
-00:19:03 --> 00:19:07
-high level is since we just need
-the current and don't care about
-
-00:19:07 --> 00:19:12
-a bunch of other properties,
-we will simply replace the bulb
-
-00:19:12 --> 00:19:15
-with a discrete object called a
-resistor.
-
-00:19:15 --> 00:19:19
-So the discrete object is a
-resistor, much like the point
-
-00:19:19 --> 00:19:23
-mass simplification that we did
-earlier that replaced the bulb
-
-00:19:23 --> 00:19:27
-filament with a object called a
-resistor, a discrete object
-
-00:19:27 --> 00:19:31
-called a resistor.
-Or a lump object called
-
-00:19:31 --> 00:19:37
-resister, and put a value next
-to it just like the mass for the
-
-00:19:37 --> 00:19:39
-object, a resistance value,
-R.
-
-00:19:39 --> 00:19:44
-OK, now what I can do is in the
-same manner, replace the battery
-
-00:19:44 --> 00:19:49
-with an object called a battery
-object, and connect that here,
-
-00:19:49 --> 00:19:52
-the voltage,
-V, applied to it.
-
-00:19:52 --> 00:19:56
-V falls across the resistor,
-and I get my I simply from
-
-00:19:56 --> 00:20:01
-Ohm's law as we divide by R.
-So, notice here,
-
-00:20:01 --> 00:20:04
-to replace this complicated
-bulb, this really twisty,
-
-00:20:04 --> 00:20:07
-weird old thing with this
-discreet thing called a
-
-00:20:07 --> 00:20:11
-resistor, and its only property
-of interest was its resistance
-
-00:20:11 --> 00:20:14
-value, R, direct analogy to what
-we did there.
-
-00:20:14 --> 00:20:18
-So, since R represents the only
-property of interest,
-
-00:20:18 --> 00:20:21
-we can simply ignore all the
-other things.
-
-00:20:21 --> 00:20:24
-So, notice here,
-we've done things the simple
-
-00:20:24 --> 00:20:25
-way.
-And remember,
-
-00:20:25 --> 00:20:28
-in EE, in the electrical
-engineering, we do things the
-
-00:20:28 --> 00:20:33
-simple way.
-OK, we could go the hard route
-
-00:20:33 --> 00:20:37
-and do Maxwell's equations,
-and get PhD's in physics,
-
-00:20:37 --> 00:20:38
-and so on.
-But out here,
-
-00:20:38 --> 00:20:42
-we are looking to do useful,
-interesting systems in the
-
-00:20:42 --> 00:20:46
-simplest way that we can.
-OK, we do things a simple way.
-
-00:20:46 --> 00:20:51
-All right, so we just did this,
-and boom, I found out what the
-
-00:20:51 --> 00:20:54
-current was.
-Now, I cheated a little bit.
-
-00:20:54 --> 00:20:58
-I've cheated a little bit.
-R is a lumped abstraction for
-
-00:20:58 --> 00:21:01
-the bulb.
-So, you look at this resistor
-
-00:21:01 --> 00:21:04
-here.
-That is simply a placeholder.
-
-00:21:04 --> 00:21:08
-It's a stand-in for this
-complicated thing called a bulb.
-
-00:21:08 --> 00:21:11
-It's a discreet object.
-It's a lumped object,
-
-00:21:11 --> 00:21:14
-and represents the bulb.
-Now, so most of 6.002 will take
-
-00:21:14 --> 00:21:17
-off from here,
-OK, and that's it.
-
-00:21:17 --> 00:21:20
-To very simple stuff,
-like V is equal to IR,
-
-00:21:20 --> 00:21:23
-it's a simple high school
-algebra to take off in that
-
-00:21:23 --> 00:21:25
-direction.
-But before we go there,
-
-00:21:25 --> 00:21:30
-it's important to understand,
-why was it that we were able to
-
-00:21:30 --> 00:21:34
-make the simplification?
-OK, we did something else.
-
-00:21:34 --> 00:21:37
-Something's going on under the
-covers here.
-
-00:21:37 --> 00:21:39
-On the one hand,
-I say let's use Maxwell's,
-
-00:21:39 --> 00:21:42
-and then I jump out and say,
-hey, we can just use this
-
-00:21:42 --> 00:21:45
-simple thing.
-I did something that allowed me
-
-00:21:45 --> 00:21:48
-to go from here to here.
-And you need to understand why
-
-00:21:48 --> 00:21:51
-I did that and how I did that.
-Understand it once,
-
-00:21:51 --> 00:21:54
-and then you won't have to need
-that information again.
-
-00:21:54 --> 00:21:58
-You just need to understand it.
-So, let's take a closer look at
-
-00:21:58 --> 00:22:02
-the bulb filament,
-and look at what we really did.
-
-00:22:02 --> 00:22:08
-So, here's my filament,
-A, and let's say that the
-
-00:22:08 --> 00:22:12
-surface area here,
-I label that SA,
-
-00:22:12 --> 00:22:17
-and the one down here SB,
-my voltage, V,
-
-00:22:17 --> 00:22:23
-applied there,
-and this is what I call my
-
-00:22:23 --> 00:22:28
-black box that I've replaced
-with a resistor.
-
-00:22:28 --> 00:22:33
-Notice that,
-in order for this to work,
-
-00:22:33 --> 00:22:40
-V and I need to be defined.
-So I needs to be defined,
-
-00:22:40 --> 00:22:45
-and V needs to be defined.
-OK, if I give you a random
-
-00:22:45 --> 00:22:49
-object, and I don't tell you
-anything else about the object,
-
-00:22:49 --> 00:22:54
-it's not clear I can do that.
-OK, if it's a much more general
-
-00:22:54 --> 00:22:58
-situation, I have to write down
-Maxwell's equations,
-
-00:22:58 --> 00:23:01
-and this is what I would write
-down.
-
-00:23:01 --> 00:23:05
-Write down J dot dS as a
-function of the coordinate here
-
-00:23:05 --> 00:23:10
-integrated over the area minus,
-OK, I would have to start from
-
-00:23:10 --> 00:23:15
-there from one of Maxwell's
-equations.
-
-00:23:15 --> 00:23:19
-All right, notice that this
-becomes IA, and this becomes IB
-
-00:23:19 --> 00:23:23
-in our simplification.
-But, if I don't tell you
-
-00:23:23 --> 00:23:26
-anything else,
-you have to start from here.
-
-00:23:26 --> 00:23:31
-You will have some varying
-current here by point.
-
-00:23:31 --> 00:23:34
-You might have some other
-current coming out here because
-
-00:23:34 --> 00:23:38
-I may have some charge buildup
-happening inside.
-
-00:23:38 --> 00:23:41
-If charge is building up inside
-the filament;
-
-00:23:41 --> 00:23:44
-then I would have to put del q
-by del t out here,
-
-00:23:44 --> 00:23:48
-right, the current in minus the
-current out must equal charge
-
-00:23:48 --> 00:23:51
-buildup.
-Whoa, where is this and where
-
-00:23:51 --> 00:23:53
-is that?
-So this is reality.
-
-00:23:53 --> 00:23:55
-This is really,
-really what I have to do.
-
-00:23:55 --> 00:24:00
-But how did I get there?
-How did I get there?
-
-00:24:00 --> 00:24:02
-The key answer is,
-as engineers,
-
-00:24:02 --> 00:24:05
-when in doubt we simplify.
-Remember, we are engineers.
-
-00:24:05 --> 00:24:09
-Our goal in life is to build
-interesting systems.
-
-00:24:09 --> 00:24:11
-OK and some are motivated by
-money.
-
-00:24:11 --> 00:24:15
-OK, so our goal is to build
-interesting systems and do good
-
-00:24:15 --> 00:24:18
-to humanity.
-So, as long as we can build a
-
-00:24:18 --> 00:24:20
-good light bulb,
-we are happy.
-
-00:24:20 --> 00:24:23
-So what we can do is we can
-say, look, all I care about is
-
-00:24:23 --> 00:24:26
-building interesting systems.
-So I can say,
-
-00:24:26 --> 00:24:32
-hey, this stuff is too hard.
-Let's make the assumption that
-
-00:24:32 --> 00:24:36
-all the systems that we will
-consider will have this thing be
-
-00:24:36 --> 00:24:37
-zero.
-OK, in other words,
-
-00:24:37 --> 00:24:41
-if I take a complete object,
-if I take an element like a
-
-00:24:41 --> 00:24:44
-resistor or a capacitor,
-the box around the entire
-
-00:24:44 --> 00:24:48
-element, OK, and I want to just
-deal with those systems in which
-
-00:24:48 --> 00:24:52
-this thing is zero.
-You can come and beat me up and
-
-00:24:52 --> 00:24:53
-say, but why?
-Why not?
-
-00:24:53 --> 00:24:57
-Why am I doing this?
-And I am saying the world is
-
-00:24:57 --> 00:24:58
-arbitrary.
-I'm an engineer;
-
-00:24:58 --> 00:25:04
-I want to build good systems.
-By making this simplification,
-
-00:25:04 --> 00:25:07
-I eliminate this squiggle
-thing, and so on.
-
-00:25:07 --> 00:25:11
-I don't want to deal with it.
-I want to make my life simple.
-
-00:25:11 --> 00:25:14
-So this is gone to zero
-because, why?
-
-00:25:14 --> 00:25:19
-Because I have said that in the
-future I will only deal with
-
-00:25:19 --> 00:25:21
-those elements for which this is
-true.
-
-00:25:21 --> 00:25:26
-I'm going to discipline myself.
-I'm going to discipline myself
-
-00:25:26 --> 00:25:32
-to only deal with those systems.
-OK, Maxwell is turning around
-
-00:25:32 --> 00:25:36
-and, you know,
-mad at me and all that stuff,
-
-00:25:36 --> 00:25:39
-but tough.
-So this, what I've said about
-
-00:25:39 --> 00:25:43
-making a simplification here,
-and this is one of the
-
-00:25:43 --> 00:25:48
-simplifications I'm making.
-And I give a name to the
-
-00:25:48 --> 00:25:51
-simplification.
-And that's called the lumped
-
-00:25:51 --> 00:25:55
-matter discipline.
-OK, so I'm saying I will only
-
-00:25:55 --> 00:26:00
-deal with elements for which if
-I put a black box around it,
-
-00:26:00 --> 00:26:06
-this is going to be true.
-And if this is going to be
-
-00:26:06 --> 00:26:10
-true, then notice,
-there is no charge buildup.
-
-00:26:10 --> 00:26:13
-Current in must equal current
-out.
-
-00:26:13 --> 00:26:15
-Ah-ha!
-So this becomes IA.
-
-00:26:15 --> 00:26:16
-This becomes IB.
-Yes.
-
-00:26:16 --> 00:26:20
-OK, I can now deal with IA's
-and IB's.
-
-00:26:20 --> 00:26:24
-And IB and IA are equal because
-this is zero.
-
-00:26:24 --> 00:26:29
-Notice that there is a whole
-bunch of depth here in the jump
-
-00:26:29 --> 00:26:33
-from here to here.
-As MIT graduates,
-
-00:26:33 --> 00:26:37
-you really, really need to
-understand why it is that we
-
-00:26:37 --> 00:26:40
-made that jump,
-and then go and use that,
-
-00:26:40 --> 00:26:43
-and do cool things.
-All right, this allows us to
-
-00:26:43 --> 00:26:46
-define I.
-We have a unique I associated
-
-00:26:46 --> 00:26:50
-with an element for the current
-through the element.
-
-00:26:50 --> 00:26:55
-We still have to worry about B,
-and I won't go through that in
-
-00:26:55 --> 00:26:57
-detail.
-The course notes have some
-
-00:26:57 --> 00:27:02
-discussion of that and so does
-the textbook.
-
-00:27:02 --> 00:27:07
-So V, AB is defined when del
-phi B, the rate of change of
-
-00:27:07 --> 00:27:11
-magnetic flux is zero.
-So, if I take the element and I
-
-00:27:11 --> 00:27:16
-take any region outside the
-element, this must be true.
-
-00:27:16 --> 00:27:20
-And you say,
-why should that be true?
-
-00:27:20 --> 00:27:23
-That's not true in general.
-Absolutely.
-
-00:27:23 --> 00:27:28
-It's not true in general.
-But I, because I choose to,
-
-00:27:28 --> 00:27:33
-I going to deal with only those
-elements.
-
-00:27:33 --> 00:27:36
-I will discipline myself.
-But these are only those
-
-00:27:36 --> 00:27:39
-elements for which this is true,
-and this is true.
-
-00:27:39 --> 00:27:42
-I'm going to limit my world.
-I'm going to create a play
-
-00:27:42 --> 00:27:44
-field for myself.
-You want to play;
-
-00:27:44 --> 00:27:47
-follow my rules.
-OK, and that's called the
-
-00:27:47 --> 00:27:50
-lumped matter discipline.
-So once you say that I'm going
-
-00:27:50 --> 00:27:54
-to adhere to the lump matter
-discipline, and this is true
-
-00:27:54 --> 00:27:56
-inside your elements.
-This is true outside the
-
-00:27:56 --> 00:27:59
-elements.
-You can define VA and VB,
-
-00:27:59 --> 00:28:03
-and good things happen to you.
-OK, let me show you a few
-
-00:28:03 --> 00:28:06
-examples of lumped elements.
-But remember,
-
-00:28:06 --> 00:28:10
-a large part of what we're
-doing is based on these two
-
-00:28:10 --> 00:28:13
-assumptions.
-And to just go through the
-
-00:28:13 --> 00:28:17
-background on that,
-I would encourage you to go to
-
-00:28:17 --> 00:28:21
-chapter 1 of your course notes
-and read through just as how
-
-00:28:21 --> 00:28:23
-this came about,
-that comes about.
-
-00:28:23 --> 00:28:28
-So, by doing that by adhering
-to a lumped matter discipline,
-
-00:28:28 --> 00:28:32
-we can now lump objects.
-We could lump a bulb into a
-
-00:28:32 --> 00:28:34
-resistor.
-OK, so to be clear,
-
-00:28:34 --> 00:28:36
-a certain number of lumped
-objects, and now,
-
-00:28:36 --> 00:28:40
-the universe is going to be
-comprised into lumped objects.
-
-00:28:40 --> 00:28:42
-OK, so before this,
-when he went home,
-
-00:28:42 --> 00:28:44
-we talked about eggs,
-and omelets,
-
-00:28:44 --> 00:28:46
-and light bulbs,
-and switches,
-
-00:28:46 --> 00:28:49
-but once you come to MIT,
-and after you've taken 6.002,
-
-00:28:49 --> 00:28:52
-you begin talking about lumped
-elements, you know,
-
-00:28:52 --> 00:28:55
-resistors, voltage sources,
-capacitors, little inky-dinky
-
-00:28:55 --> 00:29:00
-objects that follow the lumped
-matter discipline.
-
-00:29:00 --> 00:29:04
-OK, they stick to very simple
-rules, and the math that you
-
-00:29:04 --> 00:29:07
-have to do to analyze them is
-incredibly simple.
-
-00:29:07 --> 00:29:11
-What could be simpler than V is
-equal to IR?
-
-00:29:11 --> 00:29:15
-So, let me give you an example
-of interesting lumped elements,
-
-00:29:15 --> 00:29:20
-and then show you a couple of
-really nasty lumped elements.
-
-00:29:20 --> 00:29:21
+00:00:00 --> 00:00:01
+Good morning,
 OK.
 
-00:29:21 --> 00:29:29
+00:00:01 --> 00:00:05
+Let's get started.
+We have one handout today.
+
+00:00:05 --> 00:00:10
+That's your lecture notes.
+There's some copies still
+
+00:00:10 --> 00:00:14
+outside for those who haven't
+picked one up.
+
+00:00:14 --> 00:00:19
+In general, what I do is,
+in the lecture notes,
+
+00:00:19 --> 00:00:22
+I leave out large amounts of
+material.
+
+00:00:22 --> 00:00:28
+So, this will enable you to
+keep your hands busy while I'm
+
+00:00:28 --> 00:00:34
+lecturing and take down some
+notes and so on.
+
+00:00:34 --> 00:00:41
+So, don't assume that
+everything that I talk about is
+
+00:00:41 --> 00:00:44
+on here.
+Please follow along.
+
+00:00:44 --> 00:00:52
+OK, so as is my usual practice,
+let me start with a quick
+
+00:00:52 --> 00:00:58
+review of what we covered so
+far.
+
+00:00:58 --> 00:01:03
+So what we did primarily was
+looked at this discipline that
+
+00:01:03 --> 00:01:07
+we call the lump matter
+discipline, which was very
+
+00:01:07 --> 00:01:13
+similar, very reminiscent of the
+point mass simplification in
+
+00:01:13 --> 00:01:15
+physics.
+And this discipline,
+
+00:01:15 --> 00:01:20
+this set of constraints we
+imposed on ourselves,
+
+00:01:20 --> 00:01:25
+allowed us to move from
+Maxwell's equations to a very,
+
+00:01:25 --> 00:01:30
+very simple form of algebraic
+equations.
+
+00:01:30 --> 00:01:35
+And specifically,
+the discipline took two forms.
+
+00:01:35 --> 00:01:42
+One is, we said that we will
+deal with elements for whom the
+
+00:01:42 --> 00:01:50
+rate of change of magnetic flux
+is zero outside of the elements,
+
+00:01:50 --> 00:01:57
+and for whom the rate of change
+of charge I want to charge
+
+00:01:57 --> 00:02:03
+inside the element was zero.
+So, if I took any element,
+
+00:02:03 --> 00:02:07
+any element that I called a
+lump circuit element,
+
+00:02:07 --> 00:02:11
+like a resistor or a voltage
+source, and I put a black box
+
+00:02:11 --> 00:02:15
+around it, then what I'm saying
+is that the net charge inside
+
+00:02:15 --> 00:02:18
+that is going to be zero.
+And this is not true in
+
+00:02:18 --> 00:02:20
+general.
+We will see examples where,
+
+00:02:20 --> 00:02:24
+if you choose some piece of an
+element for example,
+
+00:02:24 --> 00:02:27
+there might be charge buildup,
+but net inside the,
+
+00:02:27 --> 00:02:30
+if I put a box around the
+entire element,
+
+00:02:30 --> 00:02:34
+I am going to assume that the
+rate of change of charge is
+
+00:02:34 --> 00:02:39
+going to be zero.
+So, what this did was it
+
+00:02:39 --> 00:02:44
+enabled us to create the lump
+circuit abstraction,
+
+00:02:44 --> 00:02:49
+where I could take elements,
+some element of the sort,
+
+00:02:49 --> 00:02:54
+this could be a resistor,
+a voltage source,
+
+00:02:54 --> 00:02:57
+or whatever,
+and I could now ascribe a
+
+00:02:57 --> 00:03:04
+voltage, some voltage across an
+element, and also some current,
+
+00:03:04 --> 00:03:09
+"i," that was going into the
+element.
+
+00:03:09 --> 00:03:12
+And as I go forward,
+when I label the voltages and
+
+00:03:12 --> 00:03:16
+currents across and through
+elements, I'm going to be
+
+00:03:16 --> 00:03:21
+following a convention.
+OK, the convention is that I'm
+
+00:03:21 --> 00:03:24
+going to label,
+if I label V in the following
+
+00:03:24 --> 00:03:28
+manner, then I'm going to label
+"i" for that element as a
+
+00:03:28 --> 00:03:33
+current flowing into the
+positive terminal.
+
+00:03:33 --> 00:03:36
+It's just a convention.
+By doing this,
+
+00:03:36 --> 00:03:40
+it turns out that the power
+consumed by the element is "vi"
+
+00:03:40 --> 00:03:44
+is positive.
+OK, so by choosing I going in
+
+00:03:44 --> 00:03:48
+this way into the positive
+terminal, the power consumed by
+
+00:03:48 --> 00:03:51
+the element is going to be
+positive.
+
+00:03:51 --> 00:03:55
+OK, so in general of even
+simply following this
+
+00:03:55 --> 00:03:59
+convention, when I label
+voltages and currents,
+
+00:03:59 --> 00:04:03
+I'll be labeling the current
+into an element entering in
+
+00:04:03 --> 00:04:08
+through the plus terminal.
+Remember, of course,
+
+00:04:08 --> 00:04:12
+if the current is going this
+way, let's have one amp of
+
+00:04:12 --> 00:04:15
+current flowing this way,
+then when I compute the
+
+00:04:15 --> 00:04:18
+current, "i" will come out to be
+negative.
+
+00:04:18 --> 00:04:22
+OK, so by making these
+assumptions, the assumptions of
+
+00:04:22 --> 00:04:26
+the lumped matter discipline,
+I said I was able to simplify
+
+00:04:26 --> 00:04:31
+my life tremendously.
+And, in particular what it did
+
+00:04:31 --> 00:04:36
+was it allowed me to take
+Maxwell's equations,
+
+00:04:36 --> 00:04:41
+OK, and simplify them into a
+very simple algebraic form,
+
+00:04:41 --> 00:04:46
+which has both a voltage law
+and a current law that I call
+
+00:04:46 --> 00:04:51
+Kirchhoff's voltage law,
+and Kirchhoff's current law.
+
+00:04:51 --> 00:04:55
+KVL simply states that if I
+have some circuit,
+
+00:04:55 --> 00:05:01
+and if I measured the voltages
+in any loop in the circuit,
 
+00:05:01 --> 00:05:07
+so if I look at the voltages in
+any loop, then the voltages in
 
-00:29:29 --> 00:29:33
-OK, so what you see out here,
-so we characterize lumped
+00:05:07 --> 00:05:13
+the loop would sum to zero.
+OK, so I measure voltages in
 
-00:29:33 --> 00:29:35
-elements by the VI
-characteristics.
+00:05:13 --> 00:05:16
+the loop, and they will sum to
+zero.
 
-00:29:35 --> 00:29:39
-OK, you apply voltage,
-measure the current.
+00:05:16 --> 00:05:21
+Similarly, for the current,
+if I take a node of a circuit,
 
-00:29:39 --> 00:29:43
-OK, so what I can do is I can
-plot I here, and V here,
+00:05:21 --> 00:05:25
+if I build the circuit,
+a node is a point in the
 
-00:29:43 --> 00:29:48
-and see what it looks like.
-OK, I can characterize elements
+00:05:25 --> 00:05:29
+circuit where multiple edges
+connect.
 
-00:29:48 --> 00:29:51
-by their VI relationship.
-And there are a bunch of
+00:05:29 --> 00:05:32
+If I take a node,
+then the current coming into
 
-00:29:51 --> 00:29:56
-elements that I can create based
-on the VI relationship.
+00:05:32 --> 00:05:37
+that node, the net current
+coming into a node is going to
 
-00:29:56 --> 00:30:00
-So let me show you a few
-examples.
+00:05:37 --> 00:05:40
+be zero.
+OK, so if I take any node of
 
-00:30:00 --> 00:30:02
-So for the resistor,
-since V is directly
+00:05:40 --> 00:05:45
+the circuit and sum up all the
+currents going into that node,
 
-00:30:02 --> 00:30:05
-proportional to I,
-and R is a constant,
+00:05:45 --> 00:05:51
+they will all net sum to zero.
+So, notice what I've done is by
 
-00:30:05 --> 00:30:08
-I get a straight line.
-That's the I axis,
+00:05:51 --> 00:05:55
+this discipline,
+by this constraint I imposed on
 
-00:30:08 --> 00:30:11
-the V axis, and this is the
-resistor.
+00:05:55 --> 00:06:00
+myself, I was able to make this
+incredible leap from Maxwell's
 
-00:30:11 --> 00:30:14
-What I actually have is a
-variable resistor,
+00:06:00 --> 00:06:04
+equations to these really,
+really simple algebraic
 
-00:30:14 --> 00:30:17
-so I'm going to change the
-resistance value,
+00:06:04 --> 00:06:09
+equations, KVL and KCL.
+And I promise you,
 
-00:30:17 --> 00:30:20
-R, and the curve will also
-change slope.
+00:06:09 --> 00:06:13
+going forward to the rest of
+6.002, if this is all you know,
 
-00:30:20 --> 00:30:24
-OK, I changed the value of R
-because it's a variable
+00:06:13 --> 00:06:18
+you can pretty much solve any
+circuit using these two very
 
-00:30:24 --> 00:30:30
-resistor, and the changes slope
-because my R is different.
+00:06:18 --> 00:06:20
+simple relations.
+It's actually really,
 
-00:30:30 --> 00:30:34
-OK, next, let me go to a fixed
-resistor, and this guy here on
+00:06:20 --> 00:06:24
+really simple.
+It's all very simple algebra,
 
-00:30:34 --> 00:30:37
-the screen to your left is a
-fixed resistor.
+00:06:24 --> 00:06:26
+OK?
+So, just to show you an
 
-00:30:37 --> 00:30:41
-And you see that its IV
-characteristic is a line of a
+00:06:26 --> 00:06:29
+example, let me do a little
+demonstration.
 
-00:30:41 --> 00:30:44
-given slope, 1 by R,
-and that's it.
+00:06:29 --> 00:06:33
+Let me build let me build a
+small circuit and measure some
 
-00:30:44 --> 00:30:46
-I can't change it.
-Number three,
+00:06:33 --> 00:06:37
+voltages for you,
+and show you that the voltages,
 
-00:30:46 --> 00:30:51
-I have another lumped element
-called a Zener diode that you
+00:06:37 --> 00:06:42
+indeed, add up to zero.
+So, here's my little circuit.
 
-00:30:51 --> 00:30:54
-will see in the fourth week of
-this class, and the
+00:06:42 --> 00:07:25
 
-00:30:54 --> 00:30:58
-characteristics for the Zener
-diode look like this:
-
-00:30:58 --> 00:31:01
-IV.
-If my voltage goes across the
-
-00:31:01 --> 00:31:04
-Zener diode goes up slightly,
-the current shoots up.
-
-00:31:04 --> 00:31:07
-But if the voltage becomes
-negative I don't have any
-
-00:31:07 --> 00:31:11
-current flowing into it until
-the voltage passes on the
-
-00:31:11 --> 00:31:14
-threshold, at which point my
-current begins to build up.
-
-00:31:14 --> 00:31:17
-OK, so I can increase the
-voltage a little bit,
-
-00:31:17 --> 00:31:20
-and it can show that the
-current starts building up
-
-00:31:20 --> 00:31:22
-again.
-So that's another interesting
-
-00:31:22 --> 00:31:24
-lumped element called a Zener
-diode.
-
-00:31:24 --> 00:31:26
-Let's switch to the next one
-called a diode.
-
-00:31:26 --> 00:31:30
-So a diode looks like this:
-IV.
-
-00:31:30 --> 00:31:33
-As the voltage across the diode
-becomes positive,
-
-00:31:33 --> 00:31:35
-around .6 volts,
-or thereabout,
-
-00:31:35 --> 00:31:40
-the current begins to shoot up.
-But when the voltage is below
-
-00:31:40 --> 00:31:44
-that threshold of .6,
-then my current is almost zero.
-
-00:31:44 --> 00:31:47
-It's another lumped element
-called a diode.
-
-00:31:47 --> 00:31:51
-And you will begin using these
-elements in your 002 lives to
-
-00:31:51 --> 00:31:55
-build interesting systems.
-The next example is a
-
-00:31:55 --> 00:31:57
-thermistor.
-A thermistor is a resistor
-
-00:31:57 --> 00:32:02
-whose resistance varies with
-temperature.
-
-00:32:02 --> 00:32:08
-OK, so this is a very expensive
-little hairdryer,
-
-00:32:08 --> 00:32:14
-and what I'm going to do is
-blow some hot air at my
-
-00:32:14 --> 00:32:22
-resistor, and you're going to
-see that its value is going to
-
-00:32:22 --> 00:32:27
-change depending on how much I
-heat it.
-
-00:32:27 --> 00:32:32
-So as it cools down,
-let me cool it down,
-
-00:32:32 --> 00:32:38
-so you can see it's coming
-down.
-
-00:32:38 --> 00:32:41
-I can zap it again.
-I could do this all day.
-
-00:32:41 --> 00:32:45
-This is so much fun.
-OK, so that's another
-
-00:32:45 --> 00:32:49
-interesting lumped element.
-As the temperature rises,
-
-00:32:49 --> 00:32:53
-its resistance changes.
-The next thing is called a
-
-00:32:53 --> 00:32:56
-photo resistor.
-It's a resistor.
-
-00:32:56 --> 00:33:00
-It used to be a resistor;
-Lorenzo?
-
-00:33:00 --> 00:33:03
-Oh OK, that's fine.
-So this is a photo resistor.
-
-00:33:03 --> 00:33:08
-And notice that it almost
-behaves like an open circuit.
-
-00:33:08 --> 00:33:12
-But what I'm going to do is
-shine some light on it.
-
-00:33:12 --> 00:33:16
-When I shine light on it,
-it begins to conduct and
-
-00:33:16 --> 00:33:18
-becomes a resistor of some
-value.
-
-00:33:18 --> 00:33:22
-There you go.
-OK, so that's a photo resistor.
-
-00:33:22 --> 00:33:25
-So now I'm going to show you a
-battery.
-
-00:33:25 --> 00:33:30
-Notice we did talk about
-batteries before.
-
-00:33:30 --> 00:33:33
-I'll show you a battery.
-So before you show a battery,
-
-00:33:33 --> 00:33:36
-just thinking your own minds,
-what should the IV
-
-00:33:36 --> 00:33:39
-characteristic of a battery look
-like?
-
-00:33:39 --> 00:33:41
-IV.
-A battery supplies a constant
-
-00:33:41 --> 00:33:44
-voltage.
-You know your little cell,
-
-00:33:44 --> 00:33:45
-the AA battery,
-1.5 volts?
-
-00:33:45 --> 00:33:49
-So, think of what the IV
-characteristic of a battery
-
-00:33:49 --> 00:33:53
-should look like for three
-seconds before it shows you.
-
-00:33:53 --> 00:33:55
-This is the one I showed,
-Lorenzo?.
-
-00:33:55 --> 00:34:00
-It's a straight line.
-This is a good battery.
-
-00:34:00 --> 00:34:01
-It's a straight,
-vertical line,
-
-00:34:01 --> 00:34:05
-but says that the voltage is
-1.5 volts, or thereabouts.
-
-00:34:05 --> 00:34:08
-No matter what current it
-supplies as an ideal voltage
-
-00:34:08 --> 00:34:12
-source, it has a fixed voltage,
-V, and no matter what the
-
-00:34:12 --> 00:34:15
-current going through is.
-Now, I'll show you a dud,
-
-00:34:15 --> 00:34:18
-a bad battery,
-and this is what the bad
-
-00:34:18 --> 00:34:21
-battery looks like.
-So, many of you have had your
-
-00:34:21 --> 00:34:24
-car batteries die on you.
-When you go to the store,
-
-00:34:24 --> 00:34:27
-they check your batteries.
-They use exactly this
-
-00:34:27 --> 00:34:32
-principle, that dead batteries
-have resistance.
-
-00:34:32 --> 00:34:34
-By the way, you see slopes
-here.
-
-00:34:34 --> 00:34:38
-You're thinking of resistance.
-OK, they can use this property
-
-00:34:38 --> 00:34:41
-to figure out that your battery
-is dead.
-
-00:34:41 --> 00:34:44
-So that's a dead battery.
-And finally,
-
-00:34:44 --> 00:34:47
-let me show you a bulb.
-We started with a bulb,
-
-00:34:47 --> 00:34:51
-and so I need to end,
-OK, we started with a bulb,
-
-00:34:51 --> 00:34:55
-so I need to end with a bulb.
-And what you will see is that a
-
-00:34:55 --> 00:34:57
-bulb simply behaves like a
-resistor.
-
-00:34:57 --> 00:35:02
-Its IV curve is going to look
-like this.
-
-00:35:02 --> 00:35:04
-OK, notice this is my bulb.
-And guess what,
-
-00:35:04 --> 00:35:08
-it behaves like a resistor.
-It's a very interesting kind of
-
-00:35:08 --> 00:35:11
-resistor, so I won't go into
-details for now.
-
-00:35:11 --> 00:35:14
-But notice its IV
-characteristic behaves like a
-
-00:35:14 --> 00:35:17
-resistor.
-OK, so those are some pretty
-
-00:35:17 --> 00:35:20
-standard lumped elements.
-You deal with a lot more sets
-
-00:35:20 --> 00:35:23
-of lumped elements,
-switches, MOSFETs,
-
-00:35:23 --> 00:35:26
-capacitors, inductors,
-a bunch of other fun stuff.
-
-00:35:26 --> 00:35:29
-But before we do that,
-what I wanted to tell you,
-
-00:35:29 --> 00:35:34
-don't go berserk on this
-abstraction binge.
-
-00:35:34 --> 00:35:36
-Too much of anything is bad for
-you.
-
-00:35:36 --> 00:35:39
-So what I'm going to show you
-is, abstractions or models are
-
-00:35:39 --> 00:35:43
-only valid provided you work
-within a set of constraints.
-
-00:35:43 --> 00:35:46
-Notice, we have already had
-this tacit handshake which said
-
-00:35:46 --> 00:35:49
-that we follow the discipline.
-Even after we follow the
-
-00:35:49 --> 00:35:53
-discipline, there are ranges to
-how well physical elements can
-
-00:35:53 --> 00:35:55
-behave like ideal lumped
+
+00:07:25 --> 00:07:29
+So, I'm going to show you a
+simple circuit that looks like
+
+00:07:29 --> 00:07:33
+this, and let's go ahead and
+measure some voltages and
+
+00:07:33 --> 00:07:35
+currents.
+In terms of terminology to
+
+00:07:35 --> 00:07:40
+remember, this is called a loop.
+So if I start from the point C
+
+00:07:40 --> 00:07:45
+and I travel through the voltage
+source, come to the node A down
+
+00:07:45 --> 00:07:49
+through R1 and all the way down
+through R2 back to C,
+
+00:07:49 --> 00:07:52
+that's a loop.
+Similarly, this point A is a
+
+00:07:52 --> 00:07:55
+node where resistor R1 the
+voltage source V0,
+
+00:07:55 --> 00:07:58
+and R4 are connected.
+OK, just make sure your
+
+00:07:58 --> 00:08:04
+terminology is correct.
+So, what I'll do is I'll make
+
+00:08:04 --> 00:08:10
+some quick measurements for you,
+and show you that these KVL and
+
+00:08:10 --> 00:08:14
+KCL are indeed true.
+So, the circuits up there,
+
+00:08:14 --> 00:08:18
+could I have a volunteer?
+Any volunteer?
+
+00:08:18 --> 00:08:22
+All you have to do is write
+things on the board.
+
+00:08:22 --> 00:08:26
+Come on over.
+OK, so let me take some
+
+00:08:26 --> 00:08:30
+measurements,
+and why don't you write down
+
+00:08:30 --> 00:08:35
+what I measure on the board?
+What I'll do is,
+
+00:08:35 --> 00:08:39
+let me borrow another piece of
+chalk here.
+
+00:08:39 --> 00:08:45
+What I'll do is focus on this
+loop here, and focus on this
+
+00:08:45 --> 00:08:49
+node and make some measurements.
+
+00:08:49 --> 00:09:00
+
+
+00:09:00 --> 00:09:05
+All right, so you see the
+circuit up there.
+
+00:09:05 --> 00:09:11
+OK, so I get 3 volts for the
+voltage from C to A.
+
+00:09:11 --> 00:09:16
+so why don't you write down 3
+volts?
+
+00:09:16 --> 00:09:30
+
+
+00:09:30 --> 00:09:44
+OK, so the next one is -1.6.
+And so that will be,
+
+00:09:44 --> 00:09:50
+I'm doing AB,
+V_AB.
+
+00:09:50 --> 00:10:01
+OK, and then let me do the last
+one.
+
+00:10:01 --> 00:10:08
+It is -1.37.
+The measurements,
+
+00:10:08 --> 00:10:14
+I guess, have been this way.
+So, what's written is V_AC.
+
+00:10:14 --> 00:10:18
+But it's OK for now.
+Don't worry about it.
+
+00:10:18 --> 00:10:23
+So, well, thank you.
+I appreciate your help here.
+
+00:10:23 --> 00:10:27
+OK, so within the bonds of
+experimental error,
+
+00:10:27 --> 00:10:32
+noticed that if I add up these
+three voltages,
+
+00:10:32 --> 00:10:38
+they nicely sum up to zero.
+OK, next let me focus on this
+
+00:10:38 --> 00:10:41
+node here.
+And at this node,
+
+00:10:41 --> 00:10:44
+let me go ahead and measure
+some currents.
+
+00:10:44 --> 00:10:50
+What I'll do now is change to
+an AC voltage so that I can go
+
+00:10:50 --> 00:10:55
+ahead and measure the current
+without breaking my circuit.
+
+00:10:55 --> 00:10:59
+OK, this time around,
+you'll get to see the
+
+00:10:59 --> 00:11:04
+measurements that I'm taking as
+well.
+
+00:11:04 --> 00:11:09
+So, what I have here,
+I guess you can see it this
+
+00:11:09 --> 00:11:14
+way.
+What I have here is three wires
+
+00:11:14 --> 00:11:20
+that I have pulled out from D.
+And this is the node D,
+
+00:11:20 --> 00:11:24
+OK?
+So, I have three wires coming
+
+00:11:24 --> 00:11:32
+into the node D just to make it
+a little bit easier for me to
+
+00:11:32 --> 00:11:37
+measure stuff.
+OK, so everybody keep your
+
+00:11:37 --> 00:11:42
+fingers crossed so I don't look
+like a fool here.
+
+00:11:42 --> 00:11:46
+I hope this works out.
+So, you roughly get,
+
+00:11:46 --> 00:11:48
+what's that,
+10 mV.
+
+00:11:48 --> 00:11:53
+OK, so it's about 10 mV peak to
+peak out there,
+
+00:11:53 --> 00:11:59
+and let's say that if the
+waveform raises on the left-hand
+
+00:11:59 --> 00:12:05
+side, it's positive.
+So, it's positive 10 mV.
+
+00:12:05 --> 00:12:08
+And another positive 10 mV,
+so that's 20 mV.
+
+00:12:08 --> 00:12:11
+And this time,
+it's a negative,
+
+00:12:11 --> 00:12:13
+roughly 20, I guess,
+-20.
+
+00:12:13 --> 00:12:17
+So, I'm getting,
+in terms of currents,
+
+00:12:17 --> 00:12:19
+I have a -10,
+-10, I'm sorry,
+
+00:12:19 --> 00:12:22
+positive 10,
+positive 10,
+
+00:12:22 --> 00:12:27
+and a -20 that adds up to zero.
+But more interestingly,
+
+00:12:27 --> 00:12:31
+I can show you the same thing
+by holding this current
+
+00:12:31 --> 00:12:37
+measuring probe directly across
+the node.
+
+00:12:37 --> 00:12:43
+And, notice that the net
+current that is entering into
+
+00:12:43 --> 00:12:49
+this node here is zero.
+OK, so that should just show
+
+00:12:49 --> 00:12:56
+you that KCL does indeed hold in
+practice, and it is not just a
+
+00:12:56 --> 00:13:02
+figment of our imaginations.
+So, before I go on,
+
+00:13:02 --> 00:13:05
+I wanted to point one other
+thing out.
+
+00:13:05 --> 00:13:09
+Notice that I've written down
+two assumptions of the lumped
+
+00:13:09 --> 00:13:11
+matter discipline,
+OK?
+
+00:13:11 --> 00:13:16
+There is a total assumption of
+the lump matter discipline,
+
+00:13:16 --> 00:13:19
+and that assumption is,
+in spirit, at least,
+
+00:13:19 --> 00:13:23
+shared by the point mass
+simplification in physics as
+
+00:13:23 --> 00:13:26
+well.
+Can someone tell me what that
+
+00:13:26 --> 00:13:28
+assumption is?
+A total assumption,
+
+00:13:28 --> 00:13:32
+which I did not mention,
+which you can read in your
+
+00:13:32 --> 00:13:36
+notes in section 8.2 in the
+appendix, what's a total
+
+00:13:36 --> 00:13:41
+assumption that is shared in
+spirit with the point mass
+
+00:13:41 --> 00:13:44
+simplification?
+Anybody?
+
+00:13:44 --> 00:13:49
+A total assumption to be made
+here is that in all the signals
+
+00:13:49 --> 00:13:53
+that we will study in this
+course, we've made the
+
+00:13:53 --> 00:13:57
+assumption that the signal
+speeds of interest,
+
+00:13:57 --> 00:14:01
+transition speeds,
+and so on, are much slower than
+
+00:14:01 --> 00:14:05
+the speed of light.
+OK, that my signal transition
+
+00:14:05 --> 00:14:11
+speeds of interest are much
+slower than the speed of light.
+
+00:14:11 --> 00:14:14
+Remember, the laws of motion,
+the discrete laws of motion
+
+00:14:14 --> 00:14:18
+break down if your objects begin
+moving at the speed of light.
+
+00:14:18 --> 00:14:22
+OK, the same token here,
+our lump circuit abstraction
+
+00:14:22 --> 00:14:24
+breaks down if we approach the
+speed of light.
+
+00:14:24 --> 00:14:28
+And there are follow on courses
+that talk about waveguides and
+
+00:14:28 --> 00:14:32
+other distributed analysis
+techniques that deal with
+
+00:14:32 --> 00:14:36
+signals that travel close to
+speeds of light.
+
+00:14:36 --> 00:14:41
+OK, so with that,
+let me go on to talking about
+
+00:14:41 --> 00:14:48
+method one of circuit analysis.
+This is called the basic KVL
+
+00:14:48 --> 00:14:53
+KCL method.
+So just based on those two
+
+00:14:53 --> 00:15:00
+simple algebraic relations,
+I can analyze very interesting
+
+00:15:00 --> 00:15:05
+and complicated circuits.
+The method goes as follows.
+
+00:15:05 --> 00:15:09
+So, let's say our goal is,
+given a circuit like this,
+
+00:15:09 --> 00:15:12
+our goal is to solve it.
+OK, in this course,
+
+00:15:12 --> 00:15:15
+we will do two kinds of things:
+analysis and synthesis.
+
+00:15:15 --> 00:15:17
+Analysis says,
+given a circuit,
+
+00:15:17 --> 00:15:20
+OK, what can you tell me about
+the circuit?
+
+00:15:20 --> 00:15:24
+OK, so we'll solve existing
+circuits for all the voltages
+
+00:15:24 --> 00:15:26
+and currents,
+voltages across elements,
+
+00:15:26 --> 00:15:30
+and currents through those
 elements.
 
-00:35:55 --> 00:35:58
-OK, for example,
-what we will do is show you the
+00:15:30 --> 00:15:32
+Synthesis says,
+given a function,
 
-00:35:58 --> 00:36:02
-resistor.
-And it's going to look like a
+00:15:32 --> 00:15:35
+I may ask you to go and build
+circuits.
 
-00:36:02 --> 00:36:04
-resistor.
-And I'm going to keep
+00:15:35 --> 00:15:40
+OK, so for analysis here,
+we can apply this method that I
 
-00:36:04 --> 00:36:07
-increasing the voltage around
+00:15:40 --> 00:15:44
+want to show you.
+And the idea here is that,
+
+00:15:44 --> 00:15:48
+given a circuit like this,
+let us figure out all the
+
+00:15:48 --> 00:15:53
+voltages and currents that are a
+function of the way these
+
+00:15:53 --> 00:15:57
+elements are connected.
+So, the basic KVL and KCL
+
+00:15:57 --> 00:16:02
+method has the following steps.
+The first step is to write down
+
+00:16:02 --> 00:16:08
+the element VI relationships.
+OK, right down the element VI
+
+00:16:08 --> 00:16:10
+relationships for all the
+elements.
+
+00:16:10 --> 00:16:14
+The second step is write KCL
+for all the nodes,
+
+00:16:14 --> 00:16:19
+and the third step is to write
+KVL for all the loops in the
+
+00:16:19 --> 00:16:20
+circuit.
+That's it.
+
+00:16:20 --> 00:16:23
+Just go ahead and write down
+element rules,
+
+00:16:23 --> 00:16:27
+KVL, and KCL,
+and then go ahead and solve the
+
+00:16:27 --> 00:16:29
+circuit.
+So, what we'll do,
+
+00:16:29 --> 00:16:33
+we'll do an example,
+of course.
+
+00:16:33 --> 00:16:39
+But, just as a refresher,
+we've looked at a bunch of
+
+00:16:39 --> 00:16:43
+elements so far,
+and for the resistor,
+
+00:16:43 --> 00:16:50
+the element relation says that
+V is pi R, where R is the
+
+00:16:50 --> 00:16:56
+resistance of the element here.
+For a voltage source,
+
+00:16:56 --> 00:17:01
+V is equal to V nought.
+That's the element
+
+00:17:01 --> 00:17:06
+relationship.
+And for a current source,
+
+00:17:06 --> 00:17:12
+the element is the relation is,
+"i" is simply the current
+
+00:17:12 --> 00:17:19
+flowing through the element.
+OK, so these are some of the
+
+00:17:19 --> 00:17:25
+simple element rules for the
+devices that the current source,
+
+00:17:25 --> 00:17:30
+voltage source,
+and the resistor.
+
+00:17:30 --> 00:17:34
+So let's go ahead and solve
+this simple circuit.
+
+00:17:34 --> 00:17:40
+And what I'll do is go ahead
+and solve the circuit for you.
+
+00:17:40 --> 00:17:46
+OK, if you turn to page five of
+your notes, I'm going to go
+
+00:17:46 --> 00:17:53
+ahead and edit the circuit here.
+You can scribble the values on
+
+00:17:53 --> 00:17:58
+your notes on page five.
+OK, so as a first step of my
+
+00:17:58 --> 00:18:03
+KVL KCL method,
+I need to write down all my
+
+00:18:03 --> 00:18:08
+element VI relationships.
+So, before I do that,
+
+00:18:08 --> 00:18:13
+let me go ahead and label all
+the voltages and currents that
+
+00:18:13 --> 00:18:17
+are unknowns in the circuit.
+So, let me label the voltages
+
+00:18:17 --> 00:18:22
+and currents associated with the
+voltage source as here.
+
+00:18:22 --> 00:18:26
+Notice, I continue to follow
+this convention where whenever I
+
+00:18:26 --> 00:18:31
+label voltages and currents for
+an element, I will show the
+
+00:18:31 --> 00:18:35
+current going into the positive
+terminal of the element
+
+00:18:35 --> 00:18:40
+variable, OK,
+after element variable voltage.
+
+00:18:40 --> 00:18:42
+So here, I have V nought and I
+nought.
+
+00:18:42 --> 00:18:47
+Let me pause here for five
+seconds and show you a point of
+
+00:18:47 --> 00:18:49
+confusion that happens
+sometimes.
+
+00:18:49 --> 00:18:53
+Often times,
+people confuse between what is
+
+00:18:53 --> 00:18:57
+called the variable that is
+associated with the element
+
+00:18:57 --> 00:19:01
+versus the element value.
+OK, notice that here,
+
+00:19:01 --> 00:19:07
+capital V nought is the voltage
+that this voltage source
+
+00:19:07 --> 00:19:12
+provides, while this name here,
+v nought, is simply a variable
+
+00:19:12 --> 00:19:17
+that we've used to label the
+voltage across that element.
+
+00:19:17 --> 00:19:21
+So, similarly,
+I can label v1 as the voltage
+
+00:19:21 --> 00:19:26
+across the resistor,
+and i1 is the current flowing
+
+00:19:26 --> 00:19:30
+through the resistor.
+So this method of labeling,
+
+00:19:30 --> 00:19:36
+where I follow the convention,
+that the current flows into the
+
+00:19:36 --> 00:19:44
+positive terminal is called the
+associated variables discipline.
+
+00:19:44 --> 00:19:48
+I was trying to use the word
+discipline in situations where
+
+00:19:48 --> 00:19:50
+you have a choice,
+OK, and of a variety of
+
+00:19:50 --> 00:19:54
+possible choices,
+you pick one as the convention.
+
+00:19:54 --> 00:19:56
+OK, so here,
+as a convention,
+
+00:19:56 --> 00:20:00
+we use the associated variables
+discipline, and use that method
+
+00:20:00 --> 00:20:04
+to consistently label the
+unknown voltages and currents in
+
+00:20:04 --> 00:20:09
+our circuits.
+OK, so let me continue the
+
+00:20:09 --> 00:20:13
+labeling here,
+v4, i4, i3, v3 here,
+
+00:20:13 --> 00:20:16
+and v2 and i2,
+v5, and i5.
+
+00:20:16 --> 00:20:22
+I think that's it.
+So, I've gone ahead and labeled
+
+00:20:22 --> 00:20:27
+all my unknowns.
+So each of these voltages and
+
+00:20:27 --> 00:20:35
+currents are the voltages and
+currents associated with each of
+
+00:20:35 --> 00:20:40
+the elements.
+And my goal is to solve for
+
+00:20:40 --> 00:20:44
+these.
+OK, so in terms of our solution
+
+00:20:44 --> 00:20:49
+here, let's follow the method
+that I outlined for you.
+
+00:20:49 --> 00:20:54
+So, as the first step I am
+simply going to go ahead and
+
+00:20:54 --> 00:21:00
+write down all the element VI
+relationships.
+
+00:21:00 --> 00:21:05
+OK, so as a first step,
+I'm going to go ahead and write
+
+00:21:05 --> 00:21:12
+down all the VI relationships.
+So, can someone yell out for me
+
+00:21:12 --> 00:21:16
+the VI relationship for the
+voltage source?
+
+00:21:16 --> 00:21:20
+OK, good.
+So, v0 is capital V nought,
+
+00:21:20 --> 00:21:25
+that is that the variable V
+nought is simply equal to the
+
+00:21:25 --> 00:21:29
+voltage, v0.
+Similarly, I can write the
+
+00:21:29 --> 00:21:32
+others.
+v1 is i1, R1.
+
+00:21:32 --> 00:21:36
+v2 is i2, R2,
+and so on.
+
+00:21:36 --> 00:21:39
+OK, and I have one,
+two, three, four,
+
+00:21:39 --> 00:21:44
+five, six elements.
+So, I will get six such
+
+00:21:44 --> 00:21:48
+equations.
+Step two, I'm going to go ahead
+
+00:21:48 --> 00:21:52
+and write KCL for the nodes in
+my system.
+
+00:21:52 --> 00:21:57
+So, let me start with node A.
+So, for node A,
+
+00:21:57 --> 00:22:05
+let me take as positive the
+currents going out of the node.
+
+00:22:05 --> 00:22:10
+So, I get i nought flowing out,
+plus i1 flowing out,
+
+00:22:10 --> 00:22:16
+plus i4 flowing out,
+and they must sum to zero for
+
+00:22:16 --> 00:22:20
+node A.
+Then, I can go ahead and do the
+
+00:22:20 --> 00:22:24
+other nodes, let's say,
+for example,
+
+00:22:24 --> 00:22:28
+I do node B.
+For node B, I have i2 going
+
+00:22:28 --> 00:22:31
+out.
+That's positive,
+
+00:22:31 --> 00:22:36
+i3, and i1 is coming in,
+so I get -i1 equals zero.
+
+00:22:36 --> 00:22:39
+OK, so I have one,
+two, three, four,
+
+00:22:39 --> 00:22:44
+I have four nodes.
+OK, so I would get four
+
+00:22:44 --> 00:22:47
+equations.
+It turns out that the fourth
+
+00:22:47 --> 00:22:53
+equation is not independent.
+You can derive it from the
+
+00:22:53 --> 00:22:56
+others.
+So, I get three independent
+
+00:22:56 --> 00:23:01
+equations out of this.
+I can then write KVL.
+
+00:23:01 --> 00:23:05
+And for KVL,
+I just go down my loops here.
+
+00:23:05 --> 00:23:10
+And let me go through this
+first loop here in this manner.
+
+00:23:10 --> 00:23:15
+OK, and a simple trick that I
+use, you have to be incredibly
+
+00:23:15 --> 00:23:20
+careful when you go through this
+in keeping your minuses and
+
+00:23:20 --> 00:23:23
+pluses correct.
+Otherwise you can get
+
+00:23:23 --> 00:23:26
+hopelessly muddled.
+Once you label it,
+
+00:23:26 --> 00:23:32
+you need to be sure that you
+get all your minuses and pluses
+
+00:23:32 --> 00:23:34
+correct.
+So, for KVL,
+
+00:23:34 --> 00:23:38
+what I'd like to do is,
+let's say I start at C,
+
+00:23:38 --> 00:23:40
+and from C I'm going to go to
+A.
+
+00:23:40 --> 00:23:44
+For A I go to B,
+and from B I'm going to come
+
+00:23:44 --> 00:23:46
+back to C.
+OK, that's how I traverse my
+
+00:23:46 --> 00:23:49
+loop.
+And, the trick that I'm going
+
+00:23:49 --> 00:23:52
+to follow is,
+as my finger walks through that
+
+00:23:52 --> 00:23:57
+loop, I'm going to label the
+voltage as the first sign that I
+
+00:23:57 --> 00:24:02
+see for that voltage.
+OK, so I'm going to start with
+
+00:24:02 --> 00:24:05
+C, and I go up.
+I start by punching into the
+
+00:24:05 --> 00:24:08
+voltage source element,
+and then punch into it,
+
+00:24:08 --> 00:24:10
+I hit the minus sign for the V
+nought.
+
+00:24:10 --> 00:24:14
+OK, so I'm just going to write
+down minus V nought,
+
+00:24:14 --> 00:24:18
+plus then I go through and as I
+come up to A and go down to B,
+
+00:24:18 --> 00:24:21
+I punch to the plus sign of the
+V1.
+
+00:24:21 --> 00:24:24
+So, that's plus V1.
+And then I punch into the plus
+
+00:24:24 --> 00:24:26
+sign of the V2,
+and so I get plus V2,
+
+00:24:26 --> 00:24:30
+and that is zero.
+OK, good.
+
+00:24:30 --> 00:24:33
+So, that matches what you have
+in your notes as well.
+
+00:24:33 --> 00:24:36
+So, this is the first equation.
+Similarly, I can go through my
+
+00:24:36 --> 00:24:40
+other loops and write down
+equations for each of the loops.
+
+00:24:40 --> 00:24:43
+OK, and the convention that I
+like to follow is as I go
+
+00:24:43 --> 00:24:45
+through the loop,
+I write down as a sign for the
+
+00:24:45 --> 00:24:49
+voltage the first sign that I
+counter for that element.
+
+00:24:49 --> 00:24:51
+OK, you can do the exact
+opposite, if you want,
+
+00:24:51 --> 00:24:54
+just to be different.
+But, as long as you stay
+
+00:24:54 --> 00:24:57
+consistent, you'll be OK.
+All right, so in the same
+
+00:24:57 --> 00:25:00
+manner here, there are four
+loops that I can have,
+
+00:25:00 --> 00:25:03
+so four equations.
+Again, one of them turns out to
+
+00:25:03 --> 00:25:08
+be dependent on the others.
+So I end up getting three
+
+00:25:08 --> 00:25:12
+independent equations.
+So, I get a total of 12
+
+00:25:12 --> 00:25:15
+equations.
+I get 12 equations.
+
+00:25:15 --> 00:25:20
+There are six elements,
+OK, voltage source,
+
+00:25:20 --> 00:25:24
+and five resistors.
+So, there are six unknown
+
+00:25:24 --> 00:25:27
+voltages, and six unknown
+currents.
+
+00:25:27 --> 00:25:33
+So, I have 12 equations,
+and 12 unknowns.
+
+00:25:33 --> 00:25:38
+OK, I can take all of the
+equations and put them through a
+
+00:25:38 --> 00:25:42
+big crank, and sit there and
+grind.
+
+00:25:42 --> 00:25:47
+And if I was really cruel,
+I'd give this as a homework
+
+00:25:47 --> 00:25:53
+problem, and have you grind,
+and grind, and grind until you
+
+00:25:53 --> 00:25:57
+get your six voltages and six
+currents.
+
+00:25:57 --> 00:26:01
+OK, it works.
+OK, so you get 12 equations,
+
+00:26:01 --> 00:26:07
+and this method just works.
+However, notice that this is
+
+00:26:07 --> 00:26:10
+quite a grubby method.
+It's quite grungy.
+
+00:26:10 --> 00:26:14
+I get 12 equations,
+and it's quite a pain even for
+
+00:26:14 --> 00:26:18
+a simple circuit like this.
+However, suffice it to say that
+
+00:26:18 --> 00:26:22
+this fundamental method is one
+step away from Maxwell's
+
+00:26:22 --> 00:26:25
+equations, simply works.
+OK?
+
+00:26:25 --> 00:26:28
+So what you'll do is the rest
+of this lecture,
+
+00:26:28 --> 00:26:33
+I'll introduce you to a couple
+more methods.
+
+00:26:33 --> 00:26:40
+One is an intuitive method,
+and another one called the node
+
+00:26:40 --> 00:26:46
+method is a little bit more
+formal, but is much more,
+
+00:26:46 --> 00:26:51
+I guess, terse Than the KVL KCL
+method.
+
+00:26:51 --> 00:26:56
+Method 2.
+So the relevant section to read
+
+00:26:56 --> 2.4.
+in the course notes is section
+
+358
+2.4. --> 00:27:02
+
+
+00:27:02 --> 00:27:06
+One of the things that I will
+be stressing this semester is
+
+00:27:06 --> 00:27:08
+intuition.
+What you'll find is that as you
+
+00:27:08 --> 00:27:11
+become EECS majors,
+and so on, and go on,
+
+00:27:11 --> 00:27:15
+or if you talk to your TAs or
+your professors and so on,
+
+00:27:15 --> 00:27:19
+you will find that very rarely
+do they actually go ahead and
+
+00:27:19 --> 00:27:21
+apply the formal methods of
+analysis.
+
+00:27:21 --> 00:27:25
+OK, by and large,
+engineers are able to look at a
+
+00:27:25 --> 00:27:28
+circuit and simply by
+observation write down an
+
+00:27:28 --> 00:27:31
+answer.
+And usually in the past,
+
+00:27:31 --> 00:27:35
+what we have tried to do is
+kind of ignore that process and
+
+00:27:35 --> 00:27:37
+told our students,
+look, we teach you all the
+
+00:27:37 --> 00:27:40
+formal methods,
+and you will develop your own
+
+00:27:40 --> 00:27:44
+intuition and be able to do it.
+What we'll try to do this term
+
+00:27:44 --> 00:27:47
+is try to stress the intuitive
+methods, and try to show you how
+
+00:27:47 --> 00:27:51
+the intuitive process goes,
+so you can very quickly solve
+
+00:27:51 --> 00:27:54
+many of these circuits simply by
+inspection.
+
+00:27:54 --> 00:27:57
+OK, so this method that I'm
+going to show you here is one
+
+00:27:57 --> 00:28:02
+such an intuitive method.
+And I'll call it element
+
+00:28:02 --> 00:28:08
+combination tools.
+OK, for many simple circuits,
+
+00:28:08 --> 00:28:14
+you can solve them very quickly
+by applying this method.
+
+00:28:14 --> 00:28:18
+The components of this method
+are these.
+
+00:28:18 --> 00:28:24
+I learned about how to compose
+a bunch of elements.
+
+00:28:24 --> 00:28:27
+So, let's say,
+for example,
+
+00:28:27 --> 00:28:32
+I have a set of resistors,
+R1 through RN,
+
+00:28:32 --> 00:28:38
+in series.
+OK, you can use KVL and KCL to
+
+00:28:38 --> 00:28:44
+show that this is equivalent to
+a single resistor whose value is
+
+00:28:44 --> 00:28:48
+given by the sum of the
+resistances.
+
+00:28:48 --> 00:28:54
+OK, so if I have resistors in
+series, then effectively it's
+
+00:28:54 --> 00:28:59
+the same as if there was a
+single resistor whose value is
+
+00:28:59 --> 00:29:07
+the sum of all the resistances.
+OK, you can look at the course
+
+00:29:07 --> 00:29:11
+notes for a proof for derivation
+of this fact.
+
+00:29:11 --> 00:29:16
+Similarly, if I have
+resistances in parallel,
+
+00:29:16 --> 00:29:20
+so let me call them
+conductances.
+
+00:29:20 --> 00:29:24
+A conductance is the reciprocal
+of a resistance.
+
+00:29:24 --> 00:29:31
+If resistance is measured in
+ohms, conductance is measured in
+
+00:29:31 --> 00:29:36
+mhos, M-H-O-S.
+OK, so that's the conductance
+
+00:29:36 --> 00:29:39
+is G1, G2, and G3.
+And effectively,
+
+00:29:39 --> 00:29:44
+this is the same as having a
+single conductance whose
+
+00:29:44 --> 00:29:49
+effective value is given by the
+sum of the conductances.
+
+00:29:49 --> 00:29:53
+OK, the conductances in
+parallel add,
+
+00:29:53 --> 00:30:00
+and resistances in series add.
+Similarly, for voltage sources,
+
+00:30:00 --> 00:30:06
+if I have voltage sources in
+series, then they are tantamount
+
+00:30:06 --> 00:30:10
+to the sum of the voltages.
+And similarly,
+
+00:30:10 --> 00:30:14
+for currents,
+if I have currents in parallel,
+
+00:30:14 --> 00:30:19
+then they can be viewed as a
+single current source,
+
+00:30:19 --> 00:30:24
+whose currents are the sum of
+the individual parallel
+
+00:30:24 --> 00:30:30
+currents.
+So, let's do a quick example.
+
+00:30:30 --> 00:30:36
+So let's do this example.
+So, let's say I have a circuit
+
+00:30:36 --> 00:30:41
+that looks like this,
+and three resistances.
+
+00:30:41 --> 00:30:47
+And let's say all I care about
+is the current,
+
+00:30:47 --> 00:30:50
+I, that flows through this
+wire.
+
+00:30:50 --> 00:30:54
+All I care about is that
+current.
+
+00:30:54 --> 00:31:02
+Of course, you can go ahead and
+write KVL and KCL.
+
+00:31:02 --> 00:31:06
+You will get four equations,
+and there are four unknowns.
+
+00:31:06 --> 00:31:09
+And you can solve it.
+But, I can apply my element
+
+00:31:09 --> 00:31:12
+combination rules,
+and very quickly figure out
+
+00:31:12 --> 00:31:16
+what the current I is,
+using the following technique.
+
+00:31:16 --> 00:31:19
+So, what I can do is,
+I can, first of all,
+
+00:31:19 --> 00:31:23
+take this circuit.
+And, I can compose these two
+
+00:31:23 --> 00:31:27
+resistances and show that the
+circuit is equivalent as far as
+
+00:31:27 --> 00:31:30
+this current,
+I, is concerned to the
+
+00:31:30 --> 00:31:33
+following circuit,
+R1.
+
+00:31:33 --> 00:31:39
+And I take the sum of the two
+conductances,
+
+00:31:39 --> 00:31:46
+OK, and that comes out to be
+R1, R2, R3, R2 plus R3.
+
+00:31:46 --> 00:31:54
+And then, I can further
+simplify it, and I get a single
+
+00:31:54 --> 00:32:01
+resistance, whose value is given
+by R1 plus R2,
+
+00:32:01 --> 00:32:06
+R3, R3.
+OK, I'm just simplifying the
+
+00:32:06 --> 00:32:08
+circuit.
+Now, from this circuit,
+
+00:32:08 --> 00:32:11
+I can get the answer that I
+need.
+
+00:32:11 --> 00:32:15
+I is simply the voltage,
+V, divided by R1 plus.
+
+00:32:15 --> 00:32:20
+OK, so in situations like this
+where I'm looking for a single
+
+00:32:20 --> 00:32:25
+current, I can very quickly get
+to the answer by applying some
+
+00:32:25 --> 00:32:28
+of these element combination
+rules.
+
+00:32:28 --> 00:32:34
+And, I can get rid of having to
+go through formal steps.
+
+00:32:34 --> 00:32:36
+So, in general,
+whenever you encounter a
+
+00:32:36 --> 00:32:41
+circuit, by and large attempt to
+use intuitive methods to solve
+
+00:32:41 --> 00:32:43
 it.
+And go to a formal method only
 
-00:36:07 --> 00:36:10
-OK, what's going to happen at
-some point?
+00:32:43 --> 00:32:47
+if some intuitive method fails.
+Even in your homework,
 
-00:36:10 --> 00:36:14
-I just keep doing that.
-If it's an ideal element,
+00:32:47 --> 00:32:51
+by and large,
+the homeworks are not meant to
 
-00:36:14 --> 00:36:17
-if you're a theorist,
-you say, oh yeah,
+00:32:51 --> 00:32:54
+be grungy.
+OK, if you find a lot of grunge
 
-00:36:17 --> 00:36:22
-the curve will keep extending
-until I reach infinity.
+00:32:54 --> 00:32:57
+in your homework,
+just remember you're probably
 
-00:36:22 --> 00:36:26
-But this is a practical
-resistor, so people out here can
+00:32:57 --> 00:33:04
+not using some intuitive method.
+OK, so just be cautious.
 
-00:36:26 --> 00:36:31
-cover your eyes or something.
-OK, so you're abstraction can't
+00:33:04 --> 00:33:11
+All right, so let me go on to
+the third method of circuit
 
-00:36:31 --> 00:36:36
-predict that.
-All it says is the current is
+00:33:11 --> 00:33:19
+analysis, and the third method
+is called the node method.
 
-00:36:36 --> 00:36:38
-an amp.
-It can't predict the heat,
+00:33:19 --> 00:33:28
+So, the node method is simply a
+specific application of the KVL
 
-00:36:38 --> 00:36:41
-light, or the smell.
-In the laboratory,
+00:33:28 --> 00:33:36
+KCL method and results in a
+much, much more compact form of
 
-00:36:41 --> 00:36:45
-even, you get the smell.
-You know what somebody has just
+00:33:36 --> 00:33:42
+the final equations.
+If there's one method that you
 
-00:36:45 --> 00:36:47
-done.
-So that's one example of the
+00:33:42 --> 00:33:46
+have to remember for life,
+then I would say just remember
 
-00:36:47 --> 00:36:50
-lumped abstraction breaking
-down.
+00:33:46 --> 00:33:48
+this method.
+OK, the node method is a
 
-00:36:50 --> 00:36:54
-So, if I really believe that my
-own BS, anything is a lumped
+00:33:48 --> 00:33:50
+workhorse of the easiest
+industry.
 
-00:36:54 --> 00:36:56
-element.
-So here's a pickle.
+00:33:50 --> 00:33:55
+OK, if there's one method that
+you want to consistently apply,
 
-00:36:56 --> 00:37:02
-A pickle is a lumped element.
-I can choose it as a lumped
+00:33:55 --> 00:33:58
+then this is the one to
+remember.
 
-00:37:02 --> 00:37:05
-resistor.
-But this is a very interesting
+00:33:58 --> 00:34:01
+So, let me quickly outline for
+you to method,
 
-00:37:05 --> 00:37:09
-lumped resistor.
-Don't try this at home.
+00:34:01 --> 00:34:04
+and then work out an example
+for you.
 
-00:37:09 --> 00:37:14
-This is a standard pickle into
-which you are pumping 110 V AC.
+00:34:04 --> 00:34:09
+The first step of the node
+method will be to select a
 
-00:37:14 --> 00:37:18
-I promise you,
-this is a standard pickle.
+00:34:09 --> 00:34:14
+reference or a ground node.
+This is the symbol for a ground
 
-00:37:18 --> 00:37:23
-So, it has a fixed resistance,
-but your lumped abstraction
+00:34:14 --> 00:34:16
+node.
+The ground node simply says
 
-00:37:23 --> 00:37:27
-cannot predict the nice light
-and sound effect.
+00:34:16 --> 00:34:21
+that I'm going to denote
+voltages at that point to be
 
-00:37:27 --> 00:37:32
-OK, so the last two or three
-minutes what I want to do,
+00:34:21 --> 00:34:26
+zero, and measure all my other
+voltages with reference to that
 
-00:37:32 --> 00:37:35
-so remember,
-don't get carried away by
+00:34:26 --> 00:34:30
+point.
+So, I'm going to select a
 
-00:37:35 --> 00:37:39
-abstractions.
-There are limits.
+00:34:30 --> 00:34:36
+ground node in my circuit.
+Second, I want to label the
+
+00:34:36 --> 00:34:41
+remaining voltages with respect
+to the ground node.
+
+00:34:41 --> 00:34:48
+So, label voltages for all the
+other nodes with respect to the
+
+00:34:48 --> 00:34:52
+ground node.
+Next, write KCL for each of the
+
+00:34:52 --> 00:34:57
+nodes write KCL.
+OK, but don't write KCL for the
+
+00:34:57 --> 00:35:02
+ground node.
+Remember, if you have N nodes,
+
+00:35:02 --> 00:35:07
+the node equations will give
+you N-1 independent equations.
+
+00:35:07 --> 00:35:12
+So, write KCL for the nodes,
+but don't do so for the ground
+
+00:35:12 --> 00:35:15
+node.
+Then, solve for the node
+
+00:35:15 --> 00:35:18
+voltages.
+So, let's say when we label
+
+00:35:18 --> 00:35:21
+voltages.
+I want to be labeling them as E
+
+00:35:21 --> 00:35:26
+something or the other.
+So, solve for the unknown node
+
+00:35:26 --> 00:35:31
+voltages.
+And then, once I know all the
+
+00:35:31 --> 00:35:37
+voltages associated with the
+nodes, I can then back solve for
+
+00:35:37 --> 00:35:41
+all the branch voltages and
+currents.
+
+00:35:41 --> 00:35:47
+OK, once I know all the node
+voltages, I can then go ahead
+
+00:35:47 --> 00:35:52
+and figure out all the branch
+voltages and the branch
+
+00:35:52 --> 00:35:56
+currents.
+So, let's go ahead and apply
+
+00:35:56 --> 00:36:02
+this method, and work out an
+example.
+
+00:36:02 --> 00:36:05
+Again, remember,
+if there's one method that you
+
+00:36:05 --> 00:36:08
+should remember,
+it's the node method.
+
+00:36:08 --> 00:36:11
+OK, and when in doubt,
+consistently apply the node
+
+00:36:11 --> 00:36:15
+method and it will work whether
+your circuit is linear or
+
+00:36:15 --> 00:36:20
+nonlinear, if the resistors are
+built in the US or the USSR it
+
+00:36:20 --> 00:36:23
+doesn't matter.
+OK, the node method will simply
+
+00:36:23 --> 00:36:26
+work, linear or nonlinear,
+OK?
+
+00:36:26 --> 00:36:30
+So, what I'm going to do is I'm
+going to build a circuit that's
+
+00:36:30 --> 00:36:36
+my old faithful.
+It's our old faithful,
+
+00:36:36 --> 00:36:45
+plus I'll make it a little bit
+more complicated by adding in
+
+00:36:45 --> 00:36:52
+the current source.
+So, let's go have some fun.
+
+00:36:52 --> 00:36:59
+Let's do this.
+So here's my voltage source,
+
+00:36:59 --> 00:37:04
+as before.
+OK, what I'll do is for fun,
+
+00:37:04 --> 00:37:13
+add a current source out there.
+And, you can convince
+
+00:37:13 --> 00:37:20
+yourselves that if you go ahead
+and apply the KVL KCL method,
+
+00:37:20 --> 00:37:25
+it'll really be a mess of
+equations.
+
+00:37:25 --> 00:37:28
+OK, so R1, R3,
+R4, R2, R5.
+
+00:37:28 --> 00:37:36
+OK, so let's follow our method
+and just plug and chug here.
+
+00:37:36 --> 00:37:39
+So let's apply the first step.
+I select a ground node.
 
 00:37:39 --> 00:37:42
-OK, you can't predict
-everything.
+It's a reference node from
+which I'll measure all my other
 
-00:37:42 --> 00:37:45
-OK, that's the smell of a
-pickle.
+00:37:42 --> 00:37:44
+voltages.
+OK, now without knowing
 
-00:37:45 --> 00:37:49
-OK, so let me give you a
-preview of some upcoming
+00:37:44 --> 00:37:48
+anything about the node method,
+try to use intuition as to
 
-00:37:49 --> 00:37:55
-attractions, and show you one
-more quick simplification in the
+00:37:48 --> 00:37:51
+which node you should choose as
+a ground node.
+
+00:37:51 --> 00:37:55
+Remember, you want to label the
+ground node with the voltage
 
 00:37:55 --> 00:37:58
-last few minutes.
-So what we can do,
+zero, and measure all the other
+voltages with respect to that
 
-00:37:58 --> 00:38:03
-once we build these lumped
-elements, we can connect them in
+00:37:58 --> 00:38:02
+node.
+OK, a usual trick is to pick a
 
-00:38:03 --> 00:38:07
-circuits.
-OK, so I can build a circuit,
+00:38:02 --> 00:38:07
+node which has the largest
+number of elements connected to
 
-00:38:07 --> 00:38:10
-of the sort.
-So here's a voltage source with
+00:38:07 --> 00:38:11
+it as the ground node.
+OK, and in particular,
 
-00:38:10 --> 00:38:14
-a bunch of resistors.
-I can connect them with wires
+00:38:11 --> 00:38:16
+you will find out later it's
+useful to pick a node in which
 
-00:38:14 --> 00:38:18
-and build a circuit of the sort.
-One interesting question we can
+00:38:16 --> 00:38:20
+all your voltage sources,
+the maximum number of your
 
-00:38:18 --> 00:38:21
-ask ourselves is,
-under the lumped matter
+00:38:20 --> 00:38:23
+voltage sources are also
+connected.
 
-00:38:21 --> 00:38:24
-discipline, what can we say
-about the voltages?
+00:38:23 --> 00:38:27
+OK, so in this instance,
+I'm going to choose this as my
 
-00:38:24 --> 00:38:28
-OK, if I go around the loop,
-provided my world adheres to
+00:38:27 --> 00:38:32
+ground node.
+OK, that's my first step.
 
-00:38:28 --> 00:38:32
-the lumped matter discipline,
-what can I say about the
+00:38:32 --> 00:38:38
+I chose that as my ground node.
+And I'm going to label that as
 
-00:38:32 --> 00:38:36
-voltages around this loop?
-Ah-ha, Maxwell again,
+00:38:38 --> 00:38:41
+having a voltage zero.
+Second step,
 
-00:38:36 --> 00:38:39
-right?
-So, I can write Maxwell's
+00:38:41 --> 00:38:47
+I'll label voltages of the
+other branches with respect to
 
-00:38:39 --> 00:38:42
-appropriate equation to solve
-that.
+00:38:47 --> 00:38:52
+the ground node.
+OK, so what I'll do is add this
 
-00:38:42 --> 00:38:47
-OK, voltages have something to
-do with E and your integral of E
+00:38:52 --> 00:38:55
+node here.
+So I'm going to label that
 
-00:38:47 --> 00:38:50
-dot dl and all of that stuff,
-right?
+00:38:55 --> 00:39:00
+voltage E1.
+These are my unknowns.
 
-00:38:50 --> 00:38:54
-So this is the appropriate
-Maxwell's equations to use.
+00:39:00 --> 00:39:05
+Remember, node method,
+because my node voltages are my
 
-00:38:54 --> 00:38:58
-And I want to find out what
-happens here.
+00:39:05 --> 00:39:09
+unknowns.
+So, I label this as E1.
 
-00:38:58 --> 00:39:00
-Now remember,
-under LMD, I made the
+00:39:09 --> 00:39:14
+I label this one as my unknown
+voltage, E2.
 
-00:39:00 --> 00:39:04
-assumption.
-OK, my world,
+00:39:14 --> 00:39:19
+What about this one here?
+Is that voltage unknown?
 
-00:39:04 --> 00:39:09
-my playground,
-has del phi B by del t being
+00:39:19 --> 00:39:23
+No.
+I know what the voltage is
 
-00:39:09 --> 00:39:13
-zero.
-The rate of change of flux is
+00:39:23 --> 00:39:28
+because I know that this node is
+at a voltage,
 
-00:39:13 --> 00:39:16
-zero.
-So, under these circumstances,
+00:39:28 --> 00:39:33
+V0, higher than the ground
+node.
 
-00:39:16 --> 00:39:21
-I can write this.
-I can break up this line
-
-00:39:21 --> 00:39:28
-integral into three parts across
-the voltage source and across
-
-00:39:28 --> 00:39:34
-the two resistors and write that
-down.
-
-00:39:34 --> 00:39:38
-OK, and then when I can do,
-is now that the right-hand side
+00:39:33 --> 00:39:38
+OK, notice that to go from here
+to here, I directly go through a
 
 00:39:38 --> 00:39:42
-is zero, I can simply take this.
-And I know that E dot dl across
+voltage source.
+And so, this node has voltage
 
 00:39:42 --> 00:39:45
-this element is simply VCA.
-This is VAB,
+V0.
+And I'll simply write down V0.
 
-00:39:45 --> 00:39:49
-and this is VBC equals zero.
-OK, so when I make the
+00:39:45 --> 00:39:50
+OK, try to simplify the number
+of steps that you have to go
 
-00:39:49 --> 00:39:53
-assumption that del phi B by del
-t is zero, and I go around this
+00:39:50 --> 00:39:55
+through, so directly go ahead
+and write down the voltage,
 
-00:39:53 --> 00:39:58
-loop, apply Maxwell's equations,
-what do I find?
+00:39:55 --> 00:39:58
+V0, for that node.
+What I will also do,
 
-00:39:58 --> 00:40:03
-I find that the sum of the
-voltages, VCA plus VAB plus VBC,
+00:39:58 --> 00:40:02
+is for convenience,
+I'm going to write down,
 
-00:40:03 --> 00:40:06
-is zero.
-That's fantastic.
+00:40:02 --> 00:40:08
+I'm going to use conductances.
+So I'm going to use GI in the
 
-00:40:06 --> 00:40:11
-So now, I could say hasta la
-vista to this baby here.
+00:40:08 --> 00:40:12
+place of one by RI,
+and write down a bunch of node
 
-00:40:11 --> 00:40:17
-And I can focus on this guy and
-say, Maxwell's equations,
+00:40:12 --> 00:40:14
+equations.
+OK, so step one,
 
-00:40:17 --> 00:40:22
-this thing with squiggles and
-dels and all that stuff,
+00:40:14 --> 00:40:19
+I've chosen my ground node.
+Step two, I've labeled my node
 
-00:40:22 --> 00:40:28
-can be simplified to the sum of
-the voltages across a set of
+00:40:19 --> 00:40:23
+voltages, E, OK?
+I've done that with two of my
 
-00:40:28 --> 00:40:34
-elements in a loop in a circuit
-is zero.
+00:40:23 --> 00:40:27
+steps.
+Now, let me go ahead and --
 
-00:40:34 --> 00:40:39
-OK, and this is called
-Kirchhoff's first first law,
+00:40:27 --> 00:40:41
 
-00:40:39 --> 00:40:40
-KVL.
-OK, similarly,
 
-00:40:40 --> 00:40:46
-in recitation section,
-you'll see the application of
+00:40:41 --> 00:40:44
+OK, so let me go ahead and
+apply step three.
 
-00:40:46 --> 00:40:51
-Kirchhoff's current law,
-which comes from this be equal
+00:40:44 --> 00:40:50
+And, step three says go ahead
+and apply KCL for each of the
 
-00:40:51 --> 00:40:57
-to zero, and all the currents
-coming into a node being zero.
+00:40:50 --> 00:40:54
+nodes at which you have an
+unknown node voltage.
 
-00:40:57 --> 00:41:02
-So, KVL and KCl directly come
-out of the lumped matter
+00:40:54 --> 00:40:59
+And then that will give you
+your equations.
+
+00:40:59 --> 00:41:02
+So let me start by applying KCL
+at E1.
 
 00:41:02 --> 00:41:06
-discipline.
-And you can use those to solve
+So, let me write KCL at E1.
+I do one more thing.
 
 00:41:06 --> 00:41:09
-circuits like this.
+Notice, I don't have any
+currents there.
+
+00:41:09 --> 00:41:14
+OK, so how do I write KCL?
+KCL simply says the sum of
+
+00:41:14 --> 00:41:18
+currents into a node is zero
+again, remember,
+
+00:41:18 --> 00:41:23
+by the lump matter discipline.
+So, if I don't have currents in
+
+00:41:23 --> 00:41:28
+there, so the trick that I adopt
+is that to write KCL,
+
+00:41:28 --> 00:41:34
+I use the node voltages,
+and implicitly substitute for
+
+00:41:34 --> 00:41:37
+the node voltages,
+divide by the elemental the
+
+00:41:37 --> 00:41:41
+resistance, for instance,
+so I take the node voltages,
+
+00:41:41 --> 00:41:44
+and divide by the resistance,
+get the current.
+
+00:41:44 --> 00:41:48
+OK, so I implicitly apply
+element relationships to get the
+
+00:41:48 --> 00:41:51
+node currents.
+So, the example that make it
+
+00:41:51 --> 00:41:55
+clear, so I take node E1 and,
+again, for currents going out
+
+00:41:55 --> 00:42:00
+I'm going to assume to have,
+to be positive.
+
+00:42:00 --> 00:42:05
+So, the current going up is E1
+minus V nought,
+
+00:42:05 --> 00:42:09
+divide by R1,
+so I multiplied by the G1.
+
+00:42:09 --> 00:42:16
+That's the current going up.
+Plus, the current going down is
+
+00:42:16 --> 00:42:22
+E1 minus zero where the ground
+node potential is zero,
+
+00:42:22 --> 00:42:28
+G2, OK, plus the current that
+is going to resistor R3,
+
+00:42:28 --> 00:42:35
+which is simply E1 minus E2,
+divide by R3.
+
+00:42:35 --> 00:42:37
+So, E1 minus E2,
+divide by R3,
+
+00:42:37 --> 00:42:40
+or multiplied by G3 is equal to
+zero.
+
+00:42:40 --> 00:42:44
+OK, see how I got this?
+This is simply KCL,
+
+00:42:44 --> 00:42:49
+but to get my currents,
+I simply take the differences
+
+00:42:49 --> 00:42:54
+of voltages across elements,
+and divide by the element of
+
+00:42:54 --> 00:42:58
+resistance, and I get the
+currents.
+
+00:42:58 --> 00:43:01
+OK, so I can similarly write
+KCL at E2.
+
+00:43:01 --> 00:43:06
+So, at KCL at E2,
+again, let me go outwards.
+
+00:43:06 --> 00:43:14
+So, the current going up is E2
+minus V nought multiplied by G4.
+
+00:43:14 --> 00:43:22
+The current going left is E2
+minus E1 divided by R3 or
+
+00:43:22 --> 00:43:29
+multiplied by G3.
+The current going down is E2
+
+00:43:29 --> 00:43:37
+minus zero multiplied by G5.
+And, the current going down is
+
+00:43:37 --> 00:43:40
+-I1.
+OK, you've got to be careful
+
+00:43:40 --> 00:43:46
+with your polarities here.
+So all the currents going out
+
+00:43:46 --> 00:43:50
+sum to zero.
+And here are the currents that
+
+00:43:50 --> 00:43:56
+are going out at this point.
+So what I do next is I can move
+
+00:43:56 --> 00:44:01
+the constant terms to the
+left-hand side and collect my
+
+00:44:01 --> 00:44:07
+unknowns.
+So, let me write them out here.
+
+00:44:07 --> 00:44:14
+So, let's say I get E1 here,
+OK, and from this equation,
+
+00:44:14 --> 00:44:20
+I have a V nought,
+G1, which comes out here.
+
+00:44:20 --> 00:44:26
+So, minus V nought G1 comes
+over to the other side.
+
+00:44:26 --> 00:44:34
+And, let me collect all the
+values that multiply E1.
+
+00:44:34 --> 00:44:39
+So I get, G1 is one example.
+I have G2, and I have G3.
+
+00:44:39 --> 00:44:43
+And then, for E2,
+I have minus G3.
+
+00:44:43 --> 00:44:49
+OK, so I'll simply express this
+as the element voltages
+
+00:44:49 --> 00:44:55
+multiplied by some terms in
+parentheses, and I put my
+
+00:44:55 --> 00:44:59
+external sources on the right
+hand side.
+
+00:44:59 --> 00:45:06
+Similarly, I go ahead and do
+the same thing here.
+
+00:45:06 --> 00:45:10
+In this instance,
+let me move my sources to the
+
+00:45:10 --> 00:45:13
+right.
+So, I get I1 coming out there,
+
+00:45:13 --> 00:45:16
+and I get V nought G4 coming
+out there.
+
+00:45:16 --> 00:45:21
+By the way, I just want to
+mention to you that if you're
+
+00:45:21 --> 00:45:25
+looking to fall asleep,
+this is a good time to do so
+
+00:45:25 --> 00:45:30
+because as soon as I write down
+these two equations,
+
+00:45:30 --> 00:45:36
+OK, from now on it's nap time.
+There's nothing new that you're
+
+00:45:36 --> 00:45:40
+going to learn from here on.
+It's just Anant Agarwal having
+
+00:45:40 --> 00:45:43
+fun at the blackboard,
+pushing symbols around.
+
+00:45:43 --> 00:45:46
+So, once you write down these
+two node equations,
+
+00:45:46 --> 00:45:48
+the rest of it is just grubby
+math.
+
+00:45:48 --> 00:45:52
+So, let me just have some fun.
+So let me just go ahead and do
+
+00:45:52 --> 00:45:54
+that.
+So, I moved my voltages and
+
+00:45:54 --> 00:45:58
+currents to the other side.
+And let me collect all the
+
+00:45:58 --> 00:46:01
+coefficients for E1 here.
+So, E1 minus G3,
+
+00:46:01 --> 00:46:04
+and that's it,
+I guess.
+
+00:46:04 --> 00:46:08
+OK, and then I'll do the same
+for E2.
+
+00:46:08 --> 00:46:12
+So, I get G4,
+and I get G3,
+
+00:46:12 --> 00:46:18
+and I get G5.
+OK, so notice here that I have
+
+00:46:18 --> 00:46:22
+two equations,
+and two unknowns.
+
+00:46:22 --> 00:46:29
+OK, the two equations are on
+the right hand side,
+
+00:46:29 --> 00:46:35
+I have some voltages and
+currents which are my dry
+
+00:46:35 --> 00:46:43
+voltages and dry currents.
+OK, so actually this is getting
+
+00:46:43 --> 00:46:46
+quite boring.
+I'm going to pause here,
+
+00:46:46 --> 00:46:52
+and talk about something else.
+So, you can take this and you
+
+00:46:52 --> 00:46:56
+can put it in matrix form,
+so I've done that for you on
+
+00:46:56 --> 00:47:00
+page ten.
+It's all matrix form.
+
+00:47:00 --> 00:47:03
+Yeah, I know that.
+You can use any technique to
+
+00:47:03 --> 00:47:07
+solve it, use algebraic
+techniques, use linear algebraic
+
+00:47:07 --> 00:47:09
+methods to solve it,
+use a computer,
+
+00:47:09 --> 00:47:11
+whatever you want.
+And, computers,
+
+00:47:11 --> 00:47:15
+when computers analyze
+circuits, they write down these
+
+00:47:15 --> 00:47:18
+equations, and deal with solving
+matrices.
+
+00:47:18 --> 00:47:21
+So, when you take the linear
+algebra across,
+
+00:47:21 --> 00:47:25
+how many people here have taken
+a linear algebra class?
+
+00:47:25 --> 00:47:30
+How many people here have heard
+of Gaussian elimination?
+
+00:47:30 --> 00:47:34
+How can more people have heard
+of Gaussian elimination than
+
+00:47:34 --> 00:47:37
+took a linear algebra class?
+Well anyway,
+
+00:47:37 --> 00:47:42
+so now you know why you took
+those linear algebra classes.
+
+00:47:42 --> 00:47:47
+And so, if I just collected
+these into matrix form --
+
+00:47:47 --> 00:48:06
+
+
+00:48:06 --> 00:48:09
+OK, so I just simply expressed
+those two equations in linear
+
+00:48:09 --> 00:48:12
+algebraic form,
+and here's my column vector of
+
+00:48:12 --> 00:48:15
+unknowns, and you can apply any
+of the techniques you've learned
+
+00:48:15 --> 00:48:17
+in linear algebra to solve for
+this.
+
+00:48:17 --> 00:48:20
+Gaussian elimination works.
+OK, and in computer,
+
+00:48:20 --> 00:48:23
+people doing research in
+computer techniques,
+
+00:48:23 --> 00:48:26
+or solving such equations
+simply deals with huge equations
+
+00:48:26 --> 00:48:28
+like this, building computer
+programs that,
+
+00:48:28 --> 00:48:33
+given equations like this,
+can go ahead and solve them.
+
+00:48:33 --> 00:48:36
+OK, so let me stop here and
+reemphasize that what you've
+
+00:48:36 --> 00:48:39
+done is made a huge leap from
+Maxwell's equations to using the
+
+00:48:39 --> 00:48:43
+lump matter discipline to KVL
+and KCL, which ended up giving a
+
+00:48:43 --> 00:48:46
+simple algebraic equation to
+solve, and not having to worry
+
+00:48:46 --> 00:48:49
+about partial differential
+equations that were the form of
+
+00:48:49 --> 00:48:52
+Maxwell's equations.
