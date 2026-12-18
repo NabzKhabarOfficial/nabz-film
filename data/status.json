@@ -1,6 +1,6 @@
 {
- "built": 1797545539,
- "count": 1179,
+ "built": 1797571643,
+ "count": 1176,
  "free": 192,
  "ai_key": "groq",
  "subtitle_files": 7,
@@ -12,6 +12,6 @@
  ],
  "translated": [],
  "translation_errors": [],
- "overviews_translated": 10,
+ "overviews_translated": 4,
  "overviews_missing_fa": 0
 }
