@@ -1,5 +1,5 @@
 {
- "built": 1797981262,
+ "built": 1798005880,
  "count": 1154,
  "free": 191,
  "ai_key": "groq",
@@ -12,6 +12,6 @@
  ],
  "translated": [],
  "translation_errors": [],
- "overviews_translated": 9,
+ "overviews_translated": 1,
  "overviews_missing_fa": 0
 }
